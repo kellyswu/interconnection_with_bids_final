@@ -25,8 +25,8 @@ TIE_TOL    = 1e-9 # relative slack for "equal s_j/W_j" as some projects may tie
 SIDE    = "internal" # only branches internal to PJM
 LOAD_SCALE = 2.0 # PJM-internal load x2, a summer peak by PJM's load/capacity ratio
 INTERCHANGE = 1427.0 # PJM net export, MW: 2026 summer peak case RTO net interchange.
-KV_MON  = 138.0 # lines above this KV are monitored for upgrade requirements
-KV_CONT = 230.0 # lines above this KV are considered in N-1 contingency cases
+KV_MON  = 0 # lines above this KV are monitored for upgrade requirements
+KV_CONT = 0 # lines above this KV are considered in N-1 contingency cases
 
 
 # %% Cell 3: resource class + EEFORd

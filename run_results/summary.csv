@@ -1,0 +1,16 @@
+quantity,value
+queue_projects,293
+admitted_projects,264
+requested_MW,44056.47
+admitted_MW,40161.009999999995
+admitted_MW_frac,0.9115802968326785
+phase1_exclusions,30
+phase2_readmissions,1
+upgraded_branches,21
+total_upgrade_cost,328092620.49537975
+total_payments,328092620.4953798
+budget_balance_resid,5.960464477539063e-08
+payers,182
+max_frac_of_W,0.998319478398287
+individual_rationality_ok,True
+wtp_exclusion_seconds,0.22177600860595703
