@@ -1,0 +1,831 @@
+gen_id,gen_bus,name,pg_mw,pmin_mw,pmax_mw,apf,fuel_type,gen_status,eia_plant_id,ref_us_eia,prime_mover,capacity_factor,prime_mover_source,prime_mover_detail
+1,73,Red Lion Energy Center,1.1799995686625182,1.18,5.9,3.8e-05,gas,1,58433.0,58433,FC,,gridsfm,
+2,60,,52.00000026097281,0.0,52.0,0.0,solar,1,,,PV,0.52,fuel_implied,fuel 'solar' implies PV
+5,70,Edge Moor Power - Hay Road Power Complex,14.999999647096946,15.0,75.0,0.000481,gas,1,593.0,593,ST,,gridsfm,
+6,60,Christiana Power Plant,5.19999905020084,5.2,52.0,0.000278,oil,1,,591,GT,,eia860_plant_id,EIA plant 591: GT 55 MW
+9,69,Edge Moor Power Plant,89.19999973540887,89.2,446.0,0.002862,gas,1,593.0,593,ST,,gridsfm,
+10,70,Hay Road Power Plant,41.39999955119543,41.4,207.0,0.001328,gas,1,7153.0,7153,CA,,gridsfm,
+11,51,DD Hay Road Solar 23 LLC,0.6240002609705283,0.0,0.624,0.0,solar,1,59715.0,59715,PV,0.52,gridsfm,
+12,50,West Station,1.999999048419951,2.0,20.0,0.000107,oil,1,,597,GT,,eia860_plant_id,EIA plant 597: GT 16 MW
+15,463,Braidwood Nuclear Generating Station,1224.8999882180096,1224.9,2449.8,0.00131,nuclear,1,,6022,ST,,eia860_plant_id,"EIA plant 6022: ST 2,450 MW"
+16,384,Southeast Chicago Energy Project,81.43999937033807,81.44,407.2,0.002613,gas,1,,55281,GT,,eia860_plant_id,EIA plant 55281: GT 407 MW [retired units]
+17,339,Dresden Generating Station,849.9999926331121,850.0,1700.0,0.000909,nuclear,1,,869,ST,,eia860_plant_id,"EIA plant 869: ST 2,019 MW"
+18,380,Lincoln Generating Facility,149.4200009276868,149.42,747.1,0.004795,gas,1,,55222,GT,,eia860_plant_id,EIA plant 55222: GT 692 MW
+22,462,Byron Nuclear Power Plant,1224.8999885419164,1224.9,2449.8,0.00131,nuclear,1,,6023,ST,,eia860_plant_id,"EIA plant 6023: ST 2,450 MW"
+23,519,Clinton Clean Energy Center,569.1499964963953,569.15,1138.3,0.000609,nuclear,1,,204,ST,,eia860_plant_id,"EIA plant 204: ST 1,138 MW"
+24,466,MEPI GT Facility,50.79999950506259,50.8,254.0,0.00163,gas,1,,7858,GT,,eia860_2018_plant_id,EIA plant 7858 (EIA-860 2018): GT 302 MW
+25,539,Aurora Generating Station,217.2399981950881,217.24,1086.2,0.006971,gas,1,,55279,GT,,eia860_plant_id,"EIA plant 55279: GT 1,086 MW"
+27,540,LaSalle Generating Station,1452.6615504368165,1170.0,2340.0,0.001251,nuclear,1,,6026,ST,,eia860_plant_id,"EIA plant 6026: ST 2,340 MW"
+28,228,Cordova Energy Power Plant,122.23999919995568,122.24,611.2,0.003922,gas,1,,55188,CC,,eia860_plant_id,EIA plant 55188: CT 420 MW; CA 191 MW
+29,283,Will County Electric Generating Station,152.99999875032051,153.0,510.0,0.001364,coal,1,,884,ST,,eia860_plant_id,"EIA plant 884: ST 1,269 MW [retired units]"
+30,478,Prairie State Energy Campus,529.7999950547159,529.8,1766.0,0.004722,coal,1,,55856,ST,,eia860_plant_id,"EIA plant 55856: ST 1,766 MW"
+31,255,Baldwin Energy Complex,377.879996568881,377.88,1259.6,0.003368,coal,1,,889,ST,,eia860_plant_id,"EIA plant 889: ST 1,260 MW"
+32,590,Powerton Generating Station,535.6799949959773,535.68,1785.6,0.004775,coal,1,,879,ST,,eia860_plant_id,"EIA plant 879: ST 1,786 MW"
+33,184,Havana Power Station,9.999999205512662,10.0,100.0,0.000267,,1,,891,ST,,eia860_plant_id,EIA plant 891: ST 718 MW [retired units]
+34,504,Kincaid Power Station,395.699996412246,395.7,1319.0,0.003527,coal,1,,876,ST,,eia860_plant_id,"EIA plant 876: ST 1,319 MW"
+35,449,Lee Energy Facility,138.39999901238994,138.4,692.0,0.004441,gas,1,,55236,GT,,eia860_plant_id,EIA plant 55236: GT 692 MW
+36,498,Holland Energy Facility,140.41999908199364,140.42,702.1,0.004506,gas,1,,55334,CC,,eia860_plant_id,EIA plant 55334: CT 357 MW; CA 345 MW
+37,510,Interstate Gas Power Plant,27.719999508708444,27.72,138.6,0.000889,gas,1,,7425,GT,,eia860_plant_id,EIA plant 7425: GT 139 MW
+38,894,Shelby County Generating Station,96.5999994814272,96.6,483.0,0.0031,gas,1,,55237,GT,,eia860_plant_id,EIA plant 55237: GT 483 MW
+39,549,Elgin Energy Center,107.99999934145606,108.0,540.0,0.003466,gas,1,,55438,GT,,eia860_plant_id,EIA plant 55438: GT 540 MW
+40,426,Rocky Road Power Plant,83.09999955406671,83.1,415.5,0.002667,gas,1,,55109,GT,,eia860_plant_id,EIA plant 55109: GT 416 MW
+41,342,Joliet 9 Generating Station,62.79999938246385,62.8,314.0,0.002015,gas,1,,874,ST,,eia860_plant_id,"EIA plant 874: ST 360 MW; GT 147 MW [mixed, retired units]"
+42,311,Joliet 29 Generating Station,208.79999832266108,208.8,1044.0,0.0067,gas,1,,384,ST,,eia860_plant_id,"EIA plant 384: ST 1,320 MW [retired units]"
+43,733,Calumet Energy Power Plant,62.55999936691949,62.56,312.8,0.002007,gas,1,,55296,GT,,eia860_plant_id,EIA plant 55296: GT 313 MW
+44,729,Jake Energy Storage Center,-3.461068021674433e-07,0.0,19.8,0.000159,battery,1,,59960,BA,,eia860_2018_plant_id,EIA plant 59960 (EIA-860 2018): BA 20 MW
+45,524,Goose Creek Energy Center,136.7999991545645,136.8,684.0,0.00439,gas,1,,55496,GT,,eia860_plant_id,EIA plant 55496: GT 684 MW
+46,146,Kinmundy Power Plant,53.99999947357104,54.0,270.0,0.001733,gas,1,,55204,GT,,eia860_plant_id,EIA plant 55204: GT 270 MW
+47,647,,51.99999978083481,0.0,52.0,0.0,solar,1,,,PV,0.52,fuel_implied,fuel 'solar' implies PV
+48,420,E.D. Edwards Generation Plant,193.2899984040536,193.29,644.3,0.001723,coal,1,,856,ST,,eia860_2018_plant_id,EIA plant 856 (EIA-860 2018): ST 644 MW
+50,499,Newton Power Plant,185.21999847724487,185.22,617.4,0.001651,coal,1,,6017,ST,,eia860_plant_id,EIA plant 6017: ST 617 MW
+51,570,Phoenix Solar South Farms LLC Solar Farm,2.4439992072223813,0.0,2.4440000000000004,0.0,solar,1,,62735,PV,0.52,eia860_plant_id,EIA plant 62735: PV 5 MW
+52,425,Quad Cities Nuclear Generating Station,1009.2999909430332,1009.3,2018.6,0.00108,nuclear,1,,880,ST,,eia860_plant_id,"EIA plant 880: ST 2,019 MW"
+53,652,,9.999999178604751,10.0,100.0,0.000267,,1,,,,,,
+54,707,1515 S Caron Road Power Plant,0.8399993468382216,0.84,4.2,2.7e-05,gas,1,,7770,GT,,eia860_plant_id,EIA plant 7770: GT 4 MW [retired units]
+55,609,Gibson City Energy Center,53.99999944326306,54.0,270.0,0.001733,gas,1,,55201,GT,,eia860_plant_id,EIA plant 55201: GT 270 MW
+56,476,Raccoon Creek Energy Center,91.19999948215344,91.2,456.0,0.002926,gas,1,,55417,GT,,eia860_plant_id,EIA plant 55417: GT 456 MW
+57,627,,1.6595112505935678e-06,0.0,100.0,0.000802,battery,1,,,BA,,fuel_implied,fuel 'battery' implies BA
+58,450,Nelson Energy Center,201.49999840302456,201.5,1007.5,0.006466,gas,1,,55183;60387,CC,,eia860_plant_id,EIA plant 55183;60387: GT 380 MW; CT 361 MW; CA 266 MW [mixed]
+59,680,Dallman Power Station,131.21999904018514,131.22,437.4,0.00117,coal,1,,963,ST,,eia860_plant_id,EIA plant 963: ST 230 MW
+60,209,Grand Tower Energy Center,128.17999923140653,128.18,640.9,0.004113,gas,1,,862,CC,,eia860_2023_plant_id,EIA plant 862 (EIA-860 2023): CT 446 MW; CA 194 MW
+61,560,NRG Rockford Energ Center,96.800000354006,96.8,484.0,0.003106,gas,1,,55238;55936,GT,,eia860_plant_id,EIA plant 55238;55936: GT 484 MW
+62,489,Pinckneyville Power Plant,75.99999948957633,76.0,380.0,0.002439,gas,1,,55202,GT,,eia860_plant_id,EIA plant 55202: GT 380 MW
+63,622,Tilton Power Plant,37.59999943713494,37.6,188.0,0.001207,gas,1,,7760,GT,,eia860_plant_id,EIA plant 7760: GT 188 MW
+64,808,Alsey Power Plant,34.59999949416467,34.6,173.0,0.00111,gas,1,,7818,GT,,eia860_plant_id,EIA plant 7818: GT 173 MW
+65,9340,"SCS American Bottoms 009885 Sauget, LLC",0.9359995291844586,0.0,0.936,0.0,solar,1,,64362,PV,0.52,eia860_plant_id,EIA plant 64362: PV 2 MW
+68,965,,51.99999970258232,0.0,52.0,0.0,solar,1,,,PV,0.52,fuel_implied,fuel 'solar' implies PV
+69,784,Archer Daniels Midland Decatur,100.49999934520928,100.5,335.0,0.000896,coal,1,,10865,ST,,eia860_plant_id,EIA plant 10865: ST 335 MW
+70,457,"SCS Beltway 011754 Rock Falls, LLC",0.5199978895589864,0.0,0.52,0.0,solar,1,,64364,PV,0.52,eia860_plant_id,EIA plant 64364: PV 1 MW
+72,339,"GE-Hitachi Solar - Morris, IL",0.4679984545892854,0.0,0.468,0.0,solar,1,,64920,PV,0.52,eia860_plant_id,EIA plant 64920: PV 1 MW
+73,878,Jackson Generation,257.71999785120323,257.72,1288.6,0.00827,gas,1,,62926,CS,,eia860_plant_id,"EIA plant 62926: CS 1,289 MW"
+74,570,,51.99999920722114,0.0,52.0,0.0,solar,1,,61990,PV,0.52,eia860_plant_id,EIA plant 61990: PV 0 MW
+75,328,CED Hilltop Solar,1.0399997862775037,0.0,1.04,0.0,solar,1,,63824,PV,0.52,eia860_plant_id,EIA plant 63824: PV 2 MW
+76,847,Sullivan B Community Solar LLC,1.039999628478974,0.0,1.04,0.0,solar,1,,64243,PV,0.52,eia860_plant_id,EIA plant 64243: PV 2 MW
+78,348,Marengo Solar,1.0400004890238004,0.0,1.04,0.0,solar,1,,65013,PV,0.52,eia860_plant_id,EIA plant 65013: PV 2 MW
+79,622,"Ameresco Danville Solar, LLC",1.0399989873824709,0.0,1.04,0.0,solar,1,,65227,PV,0.52,eia860_plant_id,EIA plant 65227: PV 2 MW
+80,147,Clay FC,1.0399993944842036,0.0,1.04,0.0,solar,1,,66032,PV,0.52,eia860_plant_id,EIA plant 66032: PV 2 MW
+83,774,Iroquois Solar 1B LLC CSG,1.0399974838642618,0.0,1.04,0.0,solar,1,,64229,PV,0.52,eia860_plant_id,EIA plant 64229: PV 2 MW
+84,405,Kankakee 2,1.3423779783586293e-07,0.0,0.78,0.0,solar,1,,65969,PV,0.52,eia860_plant_id,EIA plant 65969: PV 2 MW
+85,940,,51.99999944896491,0.0,52.0,0.0,solar,1,,,PV,0.52,fuel_implied,fuel 'solar' implies PV
+86,295,,51.99993838869821,0.0,52.0,0.0,solar,1,,,PV,0.52,fuel_implied,fuel 'solar' implies PV
+87,986,CPV Three Rivers Energy Center,259.9999979182003,260.0,1300.0,0.008343,gas,1,,63931,CS,,eia860_plant_id,"EIA plant 63931: CS 1,300 MW"
+88,590,,535.6799949959773,535.68,1785.6,0.004775,coal,1,,,ST,,eia860_location_size,"EIA plant 879 (0.3 km, 1,786 MW vs pmax 1,786 MW): ST 1,786 MW"
+89,805,Pearl Station,2.399999047387173,2.4,24.0,0.000128,oil,1,,6238,GT,,eia860_plant_id,EIA plant 6238: GT 24 MW
+90,9348,,51.99999920722114,0.0,52.0,0.0,solar,1,,,PV,0.52,fuel_implied,fuel 'solar' implies PV
+91,878,,51.99999727347569,0.0,52.0,0.0,solar,1,,,PV,0.52,fuel_implied,fuel 'solar' implies PV
+92,348,,52.00000048902356,0.0,52.0,0.0,solar,1,,,PV,0.52,fuel_implied,fuel 'solar' implies PV
+93,213,,51.9999996118815,0.0,52.0,0.0,solar,1,,,PV,0.52,fuel_implied,fuel 'solar' implies PV
+94,241,,51.99999971584578,0.0,52.0,0.0,solar,1,,,PV,0.52,fuel_implied,fuel 'solar' implies PV
+96,247,Prairie Creek Solar,15.5999997229536,0.0,15.600000000000003,0.0,solar,1,,66826,PV,0.52,eia860_plant_id,EIA plant 66826: PV 30 MW
+97,357,,51.99998626533658,0.0,52.0,0.0,solar,1,,,PV,0.52,fuel_implied,fuel 'solar' implies PV
+98,482,Kimmel Road Solar,25.999999513514727,0.0,26.0,0.0,solar,1,,66632,PV,0.52,eia860_plant_id,EIA plant 66632: PV 50 MW
+99,876,Elwood Energy,345.5999969775041,345.6,1728.0,0.01109,gas,1,,55199,GT,,eia860_plant_id,EIA plant 55199: GT 576 MW
+100,776,Radford's Run Wind Farm,161.24000072155377,0.0,161.23999999999998,0.0,wind,1,,59061,WT,0.58,eia860_plant_id,EIA plant 59061: WT 278 MW
+101,843,Providence Heights Wind Farm,41.75999936030463,0.0,41.76,0.0,wind,1,,56622,WT,0.58,eia860_plant_id,EIA plant 56622: WT 72 MW
+103,570,TAC-Distributed Energy Resource Hybrid,0.0579992072764788,0.0,0.058,0.0,wind,1,,61990,WT,0.58,eia860_plant_id,EIA plant 61990: WT 0 MW
+104,775,Settlers Trail Wind Farm,87.23199661776927,0.0,87.232,0.0,wind,1,,57493,WT,0.58,eia860_plant_id,EIA plant 57493: WT 150 MW
+105,740,Venice Gas Power Plant,117.1999993290055,117.2,586.0,0.003761,gas,1,,913,GT,,eia860_plant_id,EIA plant 913: GT 586 MW
+106,563,Marion Power Plant,49.7999993961201,49.8,249.00000000000003,0.001598,gas;coal,1,,976,GT,,eia860_plant_id,EIA plant 976: GT 150 MW; ST 99 MW [mixed]
+107,311,Joliet Generating Stations,9.9999991843985,10.0,100.0,0.000267,,1,,,ST,,eia860_name_match,"EIA plant 384 (name 'joliet', 0.3 km): ST 1,320 MW [retired units]"
+108,362,FedEx Chicago Solar Facility,0.7799903075719072,0.0,0.78,0.0,solar,1,,64919,PV,0.52,eia860_plant_id,EIA plant 64919: PV 2 MW
+109,930,"Mulligan Solar, LLC",36.39999984969233,0.0,36.4,0.0,solar,1,,65349,PV,0.52,eia860_plant_id,EIA plant 65349: PV 70 MW
+110,963,ESIL-PFCHICAGO 3,0.727992504978577,0.0,0.728,0.0,solar,1,,63888,PV,0.52,eia860_plant_id,EIA plant 63888: PV 1 MW
+112,246,Wolf Run Solar,72.79999969914563,0.0,72.8,0.0,solar,1,,68056,PV,0.52,eia860_plant_id,EIA plant 68056: PV 140 MW
+113,1287,Markland Hydro Station,3.4064658368368136e-06,0.0,77.7,0.000623,hydro,1,,1005,HY,,eia860_plant_id,EIA plant 1005: HY 78 MW
+114,1993,Worthington Generating Station,48.39999945232862,48.4,242.0,0.001553,gas,1,,55148,GT,,eia860_plant_id,EIA plant 55148: GT 242 MW
+115,1004,Clifty Creek Generating Station,391.0699963952735,391.07,1303.56,0.003486,coal,1,,983,ST,,eia860_plant_id,"EIA plant 983: ST 1,304 MW"
+116,1366,NIPSCO Bailly Generating Station,29.999999249921604,30.0,100.0,0.000267,coal,1,,995,ST,,eia860_plant_id,EIA plant 995: ST 604 MW [retired units]
+117,1409,Rockport Generating Station,779.9999925068719,780.0,2600.0,0.006952,coal,1,,6166,ST,,eia860_plant_id,"EIA plant 6166: ST 2,600 MW"
+118,1899,Gallagher Station,29.999999302680468,30.0,100.0,0.000267,coal,1,,,ST,,eia860_name_match,"EIA plant 1008 (name 'gallagher', 0.2 km): ST 600 MW [retired units]"
+119,2151,Twin Branch Power Plant,-2.09180868348972e-07,0.0,4.8,3.9e-05,hydro,1,,989,HY,,eia860_plant_id,EIA plant 989: HY 5 MW
+120,1419,Montpelier Electric Generating Station,47.19999952812796,47.2,236.0,0.001515,gas,1,,55229,GT,,eia860_plant_id,EIA plant 55229: GT 236 MW
+121,1839,Northwest Chiller Plant (NWCP),19.999999365115965,20.0,100.0,0.000642,gas,1,,,,,,
+122,1033,Lawrence County Power Plant,80.39999947071131,80.4,402.0,0.00258,gas,1,,7948,GT,,eia860_plant_id,EIA plant 7948: GT 402 MW
+123,1457,IND Solar Farm (Phase I),5.199999257762243,0.0,5.2,0.0,solar,1,,58391,PV,0.52,eia860_plant_id,EIA plant 58391: PV 10 MW
+124,1558,Georgetown combustion turbines,67.99999945493049,68.0,340.0,0.002182,gas,1,,7759,GT,,eia860_plant_id,EIA plant 7759: GT 340 MW
+125,1249,Eagle Valley Generating Station,128.79999918881816,128.8,644.0,0.004133,gas,1,,991,CC,,eia860_plant_id,EIA plant 991: CT 414 MW; CA 230 MW
+126,1081,Frank E. Ratts Generating Station,74.99999931357014,75.0,250.0,0.000669,coal,1,,1043,ST,,eia860_plant_id,EIA plant 1043: ST 233 MW [retired units]
+127,1459,Harding Street Station,106.46999898967856,106.47,1064.7,0.005694,oil;gas,1,,990,ST,,eia860_plant_id,EIA plant 990: ST 663 MW; GT 379 MW; IC 3 MW [mixed]
+128,1113,Petersburg Generating Station,522.3599951071956,522.36,1741.1999999999998,0.004656,coal,1,,994,ST,,eia860_plant_id,"EIA plant 994: ST 1,342 MW"
+129,1446,Gibson Generating Station,943.499990911442,943.5,3145.0,0.00841,coal,1,,6113,ST,,eia860_plant_id,"EIA plant 6113: ST 3,340 MW"
+131,1352,R.M. Schahfer Generating Station,220.99999809828284,221.0,1105.0,0.007092,gas;coal,1,,6085,ST,,eia860_plant_id,EIA plant 6085: ST 847 MW; GT 258 MW [mixed]
+133,2024,A. B. Brown Generating Station,212.03999820549743,212.04,706.8,0.00189,coal;gas,1,,6137,GT,,eia860_plant_id,EIA plant 6137: GT 647 MW
+135,1976,Warrick Power Plant,246.8399978497661,246.84,822.8,0.0022,coal,1,,6705,ST,,eia860_plant_id,EIA plant 6705: ST 823 MW
+136,1708,New Castle Solar RES,0.5719993430634345,0.0,0.5720000000000001,0.0,solar,1,,59981,PV,0.52,eia860_plant_id,EIA plant 59981: PV 1 MW
+137,1455,Vermillion Energy Facility,138.39999905854836,138.4,692.0,0.004441,gas,1,,55111,GT,,eia860_plant_id,EIA plant 55111: GT 692 MW
+138,1432,Sugar Creek Power,123.8799992055213,123.88,619.4,0.003975,gas,1,,55364,CC,,eia860_plant_id,EIA plant 55364: CT 428 MW; CA 237 MW
+139,1731,,51.99999914082256,0.0,52.0,0.0,solar,1,,,PV,0.52,fuel_implied,fuel 'solar' implies PV
+140,1915,Whiting Clean Energy Power Plant,115.35999920245446,115.36,576.8,0.003702,gas,1,,55259,CC,,eia860_plant_id,EIA plant 55259: CT 364 MW; CA 213 MW
+141,1279,Olive Solar Farm,1.5555127492859411e-06,0.0,2.6,0.0,solar,1,,59854,PV,0.52,eia860_plant_id,EIA plant 59854: PV 5 MW
+142,2450,Huntingburg Solar Park,1.0399991990979665,0.0,1.04,0.0,solar,1,,60251,PV,0.52,eia860_plant_id,EIA plant 60251: PV 2 MW
+143,1417,Whitewater Valley Power Plant,28.16999931373003,28.17,93.9,0.000251,coal,1,,1040,ST,,eia860_plant_id,EIA plant 1040: ST 94 MW
+144,1340,Anderson Power Plant,33.739999460314,33.74,168.7,0.001083,gas,1,,7336,GT,,eia860_plant_id,EIA plant 7336: GT 169 MW
+145,1424,Wheatland Gas Power Plant,100.07999945073138,100.07999999999998,500.4,0.003211,gas,1,,55224,GT,,eia860_plant_id,EIA plant 55224: GT 500 MW
+146,1779,Lawrenceburg Power Plant,246.3999980463936,246.4,1232.0,0.007907,gas,1,,55502,CC,,eia860_plant_id,EIA plant 55502: CT 696 MW; CA 536 MW
+147,1338,Henry County Peak Plant,36.2999994609842,36.3,181.5,0.001165,gas,1,,7763,GT,,eia860_plant_id,EIA plant 7763: GT 182 MW
+148,1164,Noblesville Power Plant,56.59999945141308,56.60000000000001,283.0,0.001816,gas,1,,1007,CC,,eia860_plant_id,EIA plant 1007: CT 183 MW; CA 100 MW
+149,1322,"Kokomo Solar 1, LLC",2.807997508938402,0.0,2.8080000000000003,0.0,solar,1,,60864,PV,0.52,eia860_plant_id,EIA plant 60864: PV 5 MW
+150,1233,,51.99999914502797,0.0,52.0,0.0,solar,1,,,PV,0.52,fuel_implied,fuel 'solar' implies PV
+151,2115,Twin Branch PV,2.02762110663252e-06,0.0,1.352,0.0,solar,1,,59861,PV,0.52,eia860_plant_id,EIA plant 59861: PV 3 MW
+152,1611,"Waterloo Solar, LLC",2.1441122262508687e-05,0.0,0.52,0.0,solar,1,,58796,PV,0.52,eia860_plant_id,EIA plant 58796: PV 1 MW
+153,1940,St. Joseph Energy Center,155.99999876899707,156.0,780.0,0.005006,gas,1,,57794,CC,,eia860_plant_id,EIA plant 57794: CT 520 MW; CA 260 MW
+154,1308,Richmond,16.559999458208075,16.56,82.8,0.000531,gas,1,,7335,GT,,eia860_plant_id,EIA plant 7335: GT 83 MW
+155,1372,Michigan City Generating Station,161.9999986269,162.0,540.0,0.001444,coal,1,,997,ST,,eia860_plant_id,EIA plant 997: ST 540 MW
+156,1448,Merom Power Station,323.9999970909106,324.0,1080.0,0.002888,coal,1,,6213,ST,,eia860_plant_id,"EIA plant 6213: ST 1,080 MW"
+157,2322,,51.99999939318942,0.0,52.0,0.0,solar,1,,,PV,0.52,fuel_implied,fuel 'solar' implies PV
+159,2268,Griffith,8.010552544798181e-06,0.0,1.04,0.0,solar,1,,59019,PV,0.52,eia860_plant_id,EIA plant 59019: PV 2 MW
+160,1916,East Chicago,6.666093409747034e-06,0.0,1.04,0.0,solar,1,,59018,PV,0.52,eia860_plant_id,EIA plant 59018: PV 2 MW
+163,1910,Bainbridge Solar Park,0.1559984529535801,0.0,0.156,0.0,solar,1,,,PV,0.52,fuel_implied,fuel 'solar' implies PV
+165,2372,"Pastime Farm, LLC",2.703998897115515,0.0,2.704,0.0,solar,1,,60239,PV,0.52,eia860_plant_id,EIA plant 60239: PV 5 MW
+166,1672,INDY III,1.2999991408251472,0.0,1.3,0.0,solar,1,,59823,PV,0.52,eia860_plant_id,EIA plant 59823: PV 2 MW
+167,1340,Anderson 1 Solar Park,2.5999993931903607,0.0,2.6,0.0,solar,1,,60253,PV,0.52,eia860_plant_id,EIA plant 60253: PV 5 MW
+168,1893,Anderson 2 Solar Park,4.211999397702209,0.0,4.212,0.0,solar,1,,61054,PV,0.52,eia860_plant_id,EIA plant 61054: PV 8 MW
+169,2223,,1.5555151349569065e-06,0.0,52.0,0.0,solar,1,,,PV,0.52,fuel_implied,fuel 'solar' implies PV
+170,1370,,1.5555151348354928e-06,0.0,52.0,0.0,solar,1,,,PV,0.52,fuel_implied,fuel 'solar' implies PV
+171,1610,,2.144208107240122e-05,0.0,52.0,0.0,solar,1,,,PV,0.52,fuel_implied,fuel 'solar' implies PV
+172,2340,Richmond Solar Park 3,3.3799995429457184,0.0,3.38,0.0,solar,1,,62770,PV,0.52,eia860_plant_id,EIA plant 62770: PV 6 MW
+173,1150,Gas City Solar Park,1.299998137274354,0.0,1.3,0.0,solar,1,,62767,PV,0.52,eia860_plant_id,EIA plant 62767: PV 2 MW
+175,1814,,51.999999323741264,0.0,52.0,0.0,solar,1,,,PV,0.52,fuel_implied,fuel 'solar' implies PV
+176,1921,F. B. Culley Generating Station,110.66999920195914,110.67,368.9,0.000986,coal,1,,1012,ST,,eia860_plant_id,EIA plant 1012: ST 369 MW
+177,2209,,4.895851022642365e-06,0.0,52.0,0.0,solar,1,,,PV,0.52,fuel_implied,fuel 'solar' implies PV
+178,991,Purdue University Power Station,4.319999046925267,4.32,43.2,0.000231,oil;gas,1,,50240,ST,,eia860_plant_id,EIA plant 50240: ST 42 MW; IC 2 MW [mixed]
+180,1570,Wabash Valley Power IGCC,38.39999942812823,38.4,192.0,0.001232,gas,1,,57842,GT,,eia860_plant_id,EIA plant 57842: GT 192 MW
+181,1933,SABIC Innovative Plastics Mt. Vernon,21.59999943644941,21.6,108.0,0.000693,gas,1,,58063,GT,,eia860_plant_id,EIA plant 58063: GT 108 MW
+182,1205,Crane Battery Energy Storage System,-8.107581554210084e-08,0.0,5.0,4e-05,battery,1,,64207,BA,,eia860_plant_id,EIA plant 64207: BA 5 MW
+183,1401,Whiting Refinery Power Station,16.759999334273086,16.76,83.8,0.000538,gas,1,,52130,ST,,eia860_plant_id,EIA plant 52130: ST 84 MW
+185,1092,Anderson 3,4.523999408146044,0.0,4.524,0.0,solar,1,,64244,PV,0.52,eia860_plant_id,EIA plant 64244: PV 9 MW
+186,1092,Anderson 4,4.055999408146108,0.0,4.056,0.0,solar,1,,64248,PV,0.52,eia860_plant_id,EIA plant 64248: PV 8 MW
+187,2424,,51.99999922053162,0.0,52.0,0.0,solar,1,,,PV,0.52,fuel_implied,fuel 'solar' implies PV
+188,2424,,51.99999922053162,0.0,52.0,0.0,solar,1,,,PV,0.52,fuel_implied,fuel 'solar' implies PV
+189,991,Duke Purdue CHP,2.659999341438676,2.66,13.3,8.5e-05,gas,1,,65400,GT,,eia860_plant_id,EIA plant 65400: GT 13 MW
+190,1639,Tell City Solar Park,1.663999278329351,0.0,1.664,0.0,solar,1,,62790,PV,0.52,eia860_plant_id,EIA plant 62790: PV 3 MW
+191,2402,Decatur Co. Solar RES (IN),0.5719993441061526,0.0,0.5720000000000001,0.0,solar,1,,59988,PV,0.52,eia860_plant_id,EIA plant 59988: PV 1 MW
+192,1653,Johnson Co. Solar RES,0.571999156874913,0.0,0.5720000000000001,0.0,solar,1,,59990,PV,0.52,eia860_plant_id,EIA plant 59990: PV 1 MW
+194,2301,Caterpillar Plant,2.419999353549747,2.42,12.1,7.8e-05,gas,1,,,IC,,eia860_name_match,"EIA plant 50935 (name 'caterpillar', 0.7 km): IC 7 MW"
+195,1223,,51.99999935533975,0.0,52.0,0.0,solar,1,,,PV,0.52,fuel_implied,fuel 'solar' implies PV
+196,1906,,51.99999148748161,0.0,52.0,0.0,solar,1,,,PV,0.52,fuel_implied,fuel 'solar' implies PV
+199,2057,,51.99999530630921,0.0,52.0,0.0,solar,1,,,PV,0.52,fuel_implied,fuel 'solar' implies PV
+200,1332,,51.99999930786274,0.0,52.0,0.0,solar,1,,,PV,0.52,fuel_implied,fuel 'solar' implies PV
+201,2143,,51.999996256505,0.0,52.0,0.0,solar,1,,,PV,0.52,fuel_implied,fuel 'solar' implies PV
+202,1721,Sagamore Plant Cogeneration,1.4799993478254378,1.48,7.400000000000001,4.7e-05,gas,1,,50903,ST,,eia860_plant_id,EIA plant 50903: ST 7 MW
+204,2188,Oakdale Hydroelectric Power Plant,1.8150167711590584e-07,0.0,11.8,9.5e-05,hydro,1,,999,HY,,eia860_plant_id,EIA plant 999: HY 12 MW
+205,2139,,51.999996256505,0.0,52.0,0.0,solar,1,,,PV,0.52,fuel_implied,fuel 'solar' implies PV
+206,2333,,51.99999955801204,0.0,52.0,0.0,solar,1,,,PV,0.52,fuel_implied,fuel 'solar' implies PV
+207,1332,,51.99999930786274,0.0,52.0,0.0,solar,1,,,PV,0.52,fuel_implied,fuel 'solar' implies PV
+209,1660,M. G. Emmett J. Bean Federal Center,0.9879993155903238,0.0,0.988,0.0,solar,1,,58178,PV,0.52,eia860_plant_id,EIA plant 58178: PV 2 MW
+210,1417,IMPA Richmond Solar Park,0.5199995472402312,0.0,0.52,0.0,solar,1,,59478,PV,0.52,eia860_plant_id,EIA plant 59478: PV 1 MW
+211,2486,Troy Solar,26.20799927832768,0.0,26.208,0.0,solar,1,,63929,PV,0.52,eia860_plant_id,EIA plant 63929: PV 50 MW
+212,1454,Cayuga Station,118.48999886922032,118.48999999999998,1184.9,0.006337,oil;gas;coal,1,,1001,ST,,eia860_plant_id,"EIA plant 1001: ST 1,062 MW; GT 112 MW; IC 10 MW [mixed]"
+213,1457,IND Solar Farm (Phase II),3.899999257762437,0.0,3.900000000000001,0.0,solar,1,,59424,PV,0.52,eia860_plant_id,EIA plant 59424: PV 8 MW
+214,1953,Riverstart Solar Park,103.99999966850687,0.0,104.0,0.0,solar,1,,64553,PV,0.52,eia860_plant_id,EIA plant 64553: PV 200 MW
+215,1558,Duke Building 129,1.7679991142676872,0.0,1.7680000000000002,0.0,solar,1,,59434,PV,0.52,eia860_plant_id,EIA plant 59434: PV 3 MW
+217,2496,Honeysuckle Solar,1.6119963704376204e-06,0.0,52.0,0.0,solar,1,,,PV,0.52,eia860_name_match,"EIA plant 65936 (name 'honeysuckle', 1.2 km): PV 150 MW"
+219,1226,Belmont,1.9759992350460407,0.0,1.976,0.0,solar,1,,59172,PV,0.52,eia860_plant_id,EIA plant 59172: PV 4 MW
+220,1148,Deer Creek PV,1.2999981372743534,0.0,1.3,0.0,solar,1,,59855,PV,0.52,eia860_plant_id,EIA plant 59855: PV 2 MW
+221,2370,"McDonald Solar Farm, LLC",2.7039987402699808,0.0,2.704,0.0,solar,1,,60238,PV,0.52,eia860_plant_id,EIA plant 60238: PV 5 MW
+222,2887,East Bend Power Plant,231.5999980248533,231.6,772.0,0.002064,coal,1,,6018,ST,,eia860_plant_id,EIA plant 6018: ST 772 MW
+223,1330,Mill Creek Generating Station,515.1599951793353,515.16,1717.2,0.004592,coal,1,,1364,ST,,eia860_plant_id,"EIA plant 1364: ST 1,362 MW"
+224,2746,Marshall Energy Facility,124.19999929151012,124.2,621.0,0.003985,gas,1,,55232,GT,,eia860_plant_id,EIA plant 55232: GT 688 MW
+225,2905,Trimble County Generating Station,778.2299925394101,778.23,2594.1,0.006937,coal,1,,6071,ST,,eia860_plant_id,"EIA plant 6071: ST 1,400 MW"
+226,2711,Laurel River Dam,14.076326674979947,0.0,70.0,0.000562,hydro,1,,6171,HY,,eia860_plant_id,EIA plant 6171: HY 70 MW
+227,2644,Dix Dam Generating Station,1.397508225234323e-05,0.0,28.2,0.000226,hydro,1,,1354,HY,,eia860_plant_id,EIA plant 1354: HY 28 MW
+228,2852,Haefling Generating Station,8.279999468339932,8.28,41.4,0.000266,gas,1,,1358,GT,,eia860_plant_id,EIA plant 1358: GT 41 MW
+229,1002,Ghent Generating Station,667.7699936778466,667.77,2225.9,0.005952,coal,1,,1356,ST,,eia860_plant_id,"EIA plant 1356: ST 2,226 MW"
+230,2845,Spurlock Power Station,482.5499955620666,482.55,1608.5,0.004301,coal,1,,6041,ST,,eia860_plant_id,"EIA plant 6041: ST 1,608 MW"
+231,2545,Big Sandy Plant,56.09999978894873,56.10000000000001,280.5,0.0018,gas,1,,1353,ST,,eia860_plant_id,EIA plant 1353: ST 280 MW
+232,2883,D.B. Wilson Station,152.8199988033847,152.82,509.3999999999999,0.001362,coal,1,,6823,ST,,eia860_plant_id,EIA plant 6823: ST 509 MW
+233,2880,Riverside Generating,229.9999985914027,230.0,1150.0,0.00738,gas,1,,55198,GT,,eia860_plant_id,"EIA plant 55198: GT 1,150 MW"
+236,2597,E.W. Brown Generating Station,291.5199975265241,291.52,1457.6,0.009354,gas;coal,1,,1355,GT,,eia860_plant_id,EIA plant 1355: GT 981 MW; ST 464 MW [mixed]
+237,2921,,51.99999985155134,0.0,52.0,0.0,solar,1,,,PV,0.52,fuel_implied,fuel 'solar' implies PV
+238,3060,TVA Paradise Combined Cycle Plant,229.99999827233384,230.0,1150.0,0.00738,gas,1,,1378,CC,,eia860_plant_id,EIA plant 1378: GT 694 MW; CT 693 MW; CA 467 MW [mixed]
+239,2901,Bluegrass Generating Station,124.79999919142296,124.8,624.0,0.004005,gas,1,,55164,GT,,eia860_plant_id,EIA plant 55164: GT 581 MW
+240,2775,Cooper Power Plant,103.19999932293211,103.2,344.0,0.00092,coal,1,,1384,ST,,eia860_plant_id,EIA plant 1384: ST 344 MW
+241,2743,JK Smith Generating Station,210.9999984687469,211.0,1055.0,0.006771,gas,1,,54,GT,,eia860_plant_id,EIA plant 54: GT 938 MW
+242,2553,Crittenden Solar Power Plant,1.403999670351912,0.0,1.404,0.0,solar,1,,61310,PV,0.52,eia860_plant_id,EIA plant 61310: PV 3 MW
+243,2997,Cane Run Unit 7,161.3999988536492,161.4,807.0,0.005179,gas,1,,1363,CC,,eia860_plant_id,EIA plant 1363: CT 520 MW; CA 287 MW
+244,1627,Paddys Run Power Plant,42.11999944448744,42.12,210.6,0.001352,gas,1,,1366,GT,,eia860_plant_id,EIA plant 1366: GT 211 MW
+247,2614,Wolf Creek Hydroelectric Power Plant,3.957886717345129e-05,0.0,270.0,0.002166,hydro,1,,1380,HY,,eia860_plant_id,EIA plant 1380: HY 270 MW
+248,2497,Barkley Power Plant,8.703596113082815e-06,0.0,130.0,0.001043,hydro,1,,1371,HY,,eia860_plant_id,EIA plant 1371: HY 130 MW
+249,3009,Cannelton Hydroelectric Plant,2.625733853975626e-06,0.0,87.9,0.000705,hydro,1,,57399,HY,,eia860_plant_id,EIA plant 57399: HY 88 MW
+250,3093,PPS Power Plant #1,23.99999948777251,24.0,120.0,0.00077,gas,1,,56556,GT,,eia860_plant_id,EIA plant 56556: GT 120 MW
+251,2563,Kentucky Mills Power Station,17.599999289416797,17.6,88.0,0.000377,biomass,1,,55429,ST,,eia860_plant_id,EIA plant 55429: ST 88 MW
+252,3013,,51.99999977994355,0.0,52.0,0.0,solar,1,,,PV,0.52,fuel_implied,fuel 'solar' implies PV
+253,2721,Calvert City Power Plant,5.339999456687291,5.34,26.700000000000003,0.000171,gas,1,,55308,GT,,eia860_plant_id,EIA plant 55308: GT 27 MW
+254,472,Shawnee Fossil Plant,472.4999956389466,472.5,1575.0,0.004212,coal,1,,1379,ST,,eia860_plant_id,"EIA plant 1379: ST 1,575 MW"
+255,3122,R D Green Power Station,117.19999921934186,117.2,586.0,0.003761,gas;coal,1,,6639,ST,,eia860_plant_id,EIA plant 6639: ST 586 MW
+256,2718,Kentucky Dam Powerhouse,8.755496353262482e-06,0.0,184.0,0.001476,hydro,1,,1377,HY,,eia860_plant_id,EIA plant 1377: HY 219 MW
+257,2766,Robert Reid Power Station,19.759999450196204,19.76,98.8,0.000634,gas,1,,1383,GT,,eia860_plant_id,EIA plant 1383: GT 99 MW
+258,1501,L'Oreal Solar - Florence,0.5719995615692901,0.0,0.5720000000000001,0.0,solar,1,,61744,PV,0.52,eia860_plant_id,EIA plant 61744: PV 1 MW
+259,3180,"SR Turkey Creek, LLC",25.999999817409243,0.0,26.0,0.0,solar,1,,64842,PV,0.52,eia860_plant_id,EIA plant 64842: PV 50 MW
+260,2574,TVA Paradise,9.99999921077825,10.0,100.0,0.000267,,1,,,CC,,eia860_name_match,"EIA plant 1378 (name 'paradise', 0.2 km): GT 694 MW; CT 693 MW; CA 467 MW [mixed]"
+261,3407,Herbert A. Wagner Generating Station,41.46999904513034,41.47,414.7000000000001,0.002218,oil,1,1554.0,1554,ST,,gridsfm,
+262,3519,Brandon Shores Generating Station,205.5299983160825,205.53,685.1,0.001832,coal,1,602.0,602,ST,,gridsfm,
+263,3469,,19.999999672722897,20.0,100.0,0.000642,gas,1,,,,,,
+264,3480,Brandywine Power,-4.316481229827571e-07,0.0,98.7,0.000739,gas_turbine,1,54832.0,54832,CT,,gridsfm,
+265,3488,Rock Springs Generation Facility,-6.205319665468015e-07,0.0,198.9,0.001489,gas_turbine,1,7835.0,7835,GT,,gridsfm,
+266,3535,Conowingo Hydroelectric Station,55.59999763977462,0.0,55.60000000000001,0.000446,hydro,1,1574.0,1574,HY,,gridsfm,
+267,3472,Perryman Generating Station,-6.242259703230685e-07,0.0,192.0,0.001438,gas_turbine,1,1556.0,1556,GT,,gridsfm,
+268,3453,,52.00000026322227,0.0,52.0,0.0,solar,1,,,PV,0.52,fuel_implied,fuel 'solar' implies PV
+269,30,Town of Elkton Solar Energy Project,0.8320002609981798,0.0,0.8320000000000001,0.0,solar,1,60089.0,60089,PV,0.52,gridsfm,
+270,3472,Archdiocese of Baltimore solar,1.040000261952951,0.0,1.04,0.0,solar,1,60663.0,60663;60662,PV,0.52,gridsfm,
+271,3471,,1.040000261952951,0.0,1.04,0.0,solar,1,60669.0,60669;60668;60667;60666;60665;60664;60708,PV,0.52,gridsfm,
+272,3453,,2.080000263222508,0.0,2.08,0.0,solar,1,62208.0,62208,PV,0.52,gridsfm,
+273,3527,PSEG Keys Energy Center,71.91999973702929,71.92,359.6,0.002308,gas,1,60302.0,60302,CA,,gridsfm,
+275,3413,Wheelabrator Baltimore Refuse,18.06000154217433,18.06,60.2,0.000258,waste,1,10629.0,10629,ST,,gridsfm,
+277,3488,Wildcat Point Generation Facility,98.59999976609905,98.6,493.0,0.003164,gas,1,59220.0,59220,CA,,gridsfm,
+278,3377,Deep Creek Hydroelectric Station,9.99999756951392,0.0,10.0,8e-05,hydro,1,1567.0,1567,HY,,gridsfm,
+279,3481,CPV St. Charles Energy Center,65.6199997438656,65.62,328.1,0.002106,gas,1,56846.0,56846,CA,,gridsfm,
+280,3487,Chalk Point Generating Station,131.79999907874603,131.8,659.0,0.004229,gas,1,1571.0,65285;1571,ST,,gridsfm,
+281,3304,,52.00000026243854,0.0,52.0,0.0,solar,1,,,PV,0.52,fuel_implied,fuel 'solar' implies PV
+282,3332,NRG Chalk Point CT,9.39999904060258,9.4,94.0,0.000503,oil,1,61890.0,61890,GT,,gridsfm,
+283,3572,Philadelphia Power Plant,2.0699990484852457,2.07,20.7,0.000111,oil,1,1557.0,1557,GT,,gridsfm,
+285,3431,White Marsh Solar,0.780000261953125,0.0,0.78,0.0,solar,1,64644.0,64644,PV,0.52,gridsfm,
+288,3482,Morgantown Generating Station,6.499999034705437,6.5,65.0,0.000348,oil,1,1573.0,1573,GT,,gridsfm,
+289,8579,Possum Point Power Station,52.999999721270974,53.0,265.0,0.001701,gas,1,3804.0,3804,CA,,gridsfm,
+292,3328,Montgomery County Resource Recovery Facility,20.34000155417604,20.34,67.8,0.00029,waste,1,50657.0,50657,ST,,gridsfm,
+293,3328,Dickerson Generating Station,-6.540649046210029e-07,0.0,163.0,0.00122,gas_turbine,1,1572.0,1572,GT,,gridsfm,
+294,3398,Old Court Rd Solar,1.040000262210813,0.0,1.04,0.0,solar,1,63237.0,63237,PV,0.52,gridsfm,
+295,3487,NRG Chalk Point,-5.969927493499717e-07,0.0,103.0,0.000771,gas_turbine,1,1571.0,,GT,,gridsfm,
+296,3432,BTC2 Solar (CSG),1.0400002619529505,0.0,1.04,0.0,solar,1,63072.0,63072,PV,0.52,gridsfm,
+297,3320,Montgomery County Correctional Facility,0.7280002631731743,0.0,0.728,0.0,solar,1,60820.0,60820,PV,0.52,gridsfm,
+299,3320,,52.00000026317244,0.0,52.0,0.0,solar,1,,,PV,0.52,fuel_implied,fuel 'solar' implies PV
+300,3455,Union Bridge Solar,4.264000262665949,0.0,4.263999999999999,0.0,solar,1,67145.0,67145,PV,0.52,gridsfm,
+303,3786,D.C. Cook Nuclear Power Plant,1142.649988933,1142.65,2285.3,0.001222,nuclear,1,,6000,ST,,eia860_plant_id,"EIA plant 6000: ST 2,285 MW"
+304,3801,Enrico Fermi Nuclear Generating Station,640.4999940085014,640.5,1281.0,0.000685,nuclear;oil,1,,1729,ST,,eia860_plant_id,"EIA plant 1729: ST 1,217 MW; GT 64 MW [mixed]"
+305,3810,New Covert Generating Facility,235.1999979063645,235.2,1176.0,0.007547,gas,1,,55297,CC,,eia860_plant_id,EIA plant 55297: CT 735 MW; CA 441 MW
+306,4447,Dean Power Plant,71.51999925914487,71.52,357.6,0.002295,gas,1,,55718,GT,,eia860_plant_id,EIA plant 55718: GT 358 MW
+307,3847,Renaissance Power Plant,156.3999986990675,156.4,782.0,0.005019,gas,1,,55402,GT,,eia860_plant_id,EIA plant 55402: GT 782 MW
+308,4314,Monroe Energy Center,987.9299903397834,987.9299999999998,3293.1,0.008806,coal,1,,1733,ST,,eia860_plant_id,"EIA plant 1733: ST 3,280 MW"
+309,3939,48th Street Generation Station,32.339999253324166,32.34,161.7,0.001038,gas,1,,7268,GT,,eia860_plant_id,EIA plant 7268: GT 162 MW
+310,3943,Sumpter Generating Facility,67.99999925918478,68.0,340.0,0.002182,gas,1,,7972,GT,,eia860_plant_id,EIA plant 7972: GT 340 MW
+311,4151,Erickson Power Plant,46.40999920312204,46.41,154.7,0.000414,coal,1,,1832,ST,,eia860_plant_id,EIA plant 1832: ST 155 MW [retired units]
+312,3836,D. E. Karn Generating Plant,229.7999979687644,229.8,1149.0,0.007374,gas,1,,1702,ST,,eia860_plant_id,"EIA plant 1702: ST 1,402 MW"
+313,3866,Zeeland Generating Station,193.63999832676643,193.64,968.2,0.006214,gas,1,,55087,CC,,eia860_plant_id,EIA plant 55087: CT 377 MW; GT 377 MW; CA 213 MW [mixed]
+314,3699,Ludington Pumped Storage Power Plant,-5.071581164245069e-07,0.0,1978.8,0.015874,hydro,1,,1713,PS,,eia860_plant_id,"EIA plant 1713: PS 1,979 MW"
+315,4476,Mistersky Gas Power Plant,28.399999253769376,28.4,142.0,0.000911,gas,1,,,GT,,eia860_location_size,"EIA plant 1728 (1.5 km, 142 MW vs pmax 142 MW): GT 142 MW"
+317,4283,NCRC Central Energy Plant,1.2399990425489604,1.24,12.4,6.6e-05,oil;gas,1,,54604,IC,,eia860_plant_id,EIA plant 54604: IC 9 MW; GT 3 MW [mixed]
+318,3843,Midland Cogeneration Venture,370.7599965618307,370.76,1853.8,0.011897,gas,1,,10745,CC,,eia860_plant_id,"EIA plant 10745: CT 1,045 MW; CA 803 MW"
+319,3689,Croton Hydroelectric Plant,-5.072028010645417e-07,0.0,8.9,7.1e-05,hydro,1,,1701,HY,,eia860_plant_id,EIA plant 1701: HY 9 MW
+320,4024,Hodenpyl Power Plant,-5.070503919358539e-07,0.0,17.0,0.000136,hydro,1,,1708,HY,,eia860_plant_id,EIA plant 1708: HY 17 MW
+321,4365,C W Tippy Power Plant,-5.070503899313824e-07,0.0,20.1,0.000161,hydro,1,,1698,HY,,eia860_plant_id,EIA plant 1698: HY 20 MW
+323,3642,Livingston Generating Station,34.01999925381921,34.02,170.1,0.001092,gas,1,,55102,GT,,eia860_plant_id,EIA plant 55102: GT 170 MW
+326,3958,River Rouge Power Complex,1.0799990423565375,1.08,10.8,5.8e-05,oil,1,,1740,IC,,eia860_plant_id,EIA plant 1740: IC 11 MW [retired units]
+328,4135,Gaylord Power Plant,14.039999248550522,14.04,70.2,0.000451,gas,1,,7932,GT,,eia860_plant_id,EIA plant 7932: GT 70 MW
+329,3605,Viking Energy,3.599999184380549,3.6000000000000005,18.0,7.7e-05,biomass,1,,50772,ST,,eia860_plant_id,EIA plant 50772: ST 20 MW
+330,4200,Four Mile Hydropower Project,-5.064559746812596e-07,0.0,2.0,1.6e-05,hydro,1,,54341,HY,,eia860_plant_id,EIA plant 54341: HY 2 MW
+331,3807,Slocum Power Plant,1.349999042666871,1.35,13.5,7.2e-05,oil,1,,1741,IC,,eia860_plant_id,EIA plant 1741: IC 14 MW [retired units]
+332,4283,,-1.1476946601717925e-07,0.0,52.0,0.0,solar,1,,,PV,0.52,fuel_implied,fuel 'solar' implies PV
+333,4252,Alpine Power Plant,90.7599992599328,90.76,453.8,0.002912,gas,1,,59926,GT,,eia860_plant_id,EIA plant 59926: GT 454 MW
+334,3650,Tower Power Plant,2.1299990432830955,2.13,21.3,0.000114,oil,1,,1873,GT,,eia860_plant_id,EIA plant 1873: GT 21 MW
+335,3811,,1.3499990426573434,1.35,13.5,7.2e-05,oil,1,,,IC,,eia860_location_size,"EIA plant 6034 (0.6 km, 14 MW vs pmax 14 MW): IC 14 MW"
+336,4439,Washington Ave Power Plant,4.79999924222421,4.8,24.0,0.000154,gas,1,,,,,,
+337,3956,Delray Peaking Facility,28.43999925376971,28.44,142.2,0.000913,gas,1,,1728,GT,,eia860_plant_id,EIA plant 1728: GT 142 MW
+340,3685,Kalkaska CT #1 Power Plant,12.099999247626103,12.1,60.5,0.000388,gas,1,,7984,GT,,eia860_plant_id,EIA plant 7984: GT 60 MW
+342,3859,Greenwood Energy Center Industrial Park,214.25999812372064,214.26,1071.3,0.006875,gas,1,,6035,ST,,eia860_plant_id,EIA plant 6035: ST 815 MW; GT 256 MW [mixed]
+344,4188,Holland Energy Park,29.879999252812624,29.880000000000003,149.4,0.000959,gas,1,,59093,CC,,eia860_plant_id,EIA plant 59093: CT 106 MW; CA 43 MW
+345,3758,Watervliet PV,-1.5690369593184322e-07,0.0,2.392,0.0,solar,1,,59853,PV,0.52,eia860_plant_id,EIA plant 59853: PV 5 MW
+346,4367,TES Filer City Station,20.9999991975988,21.0,70.0,0.000187,coal,1,,50835,ST,,eia860_plant_id,EIA plant 50835: ST 70 MW
+347,4082,,9.99999914735306,10.0,100.0,0.000267,,1,,,,,,
+348,3621,Hillman Power,4.39999918520078,4.4,22.0,9.4e-05,biomass,1,,10346,ST,,eia860_2018_plant_id,EIA plant 10346 (EIA-860 2018): ST 20 MW
+350,3923,,-1.150412879839276e-07,0.0,52.0,0.0,solar,1,,,PV,0.52,fuel_implied,fuel 'solar' implies PV
+351,4146,REO Town Cogeneration Plant,19.599999252669708,19.6,98.0,0.000629,gas,1,,58427,CC,,eia860_plant_id,EIA plant 58427: CT 84 MW; CA 14 MW
+352,4238,Michigan Power LP,27.61999925239001,27.62,138.1,0.000886,gas,1,,54915,CC,,eia860_plant_id,EIA plant 54915: CT 80 MW; CA 58 MW
+353,3982,,-1.2988733749710154e-07,0.0,52.0,0.0,solar,1,,,PV,0.52,fuel_implied,fuel 'solar' implies PV
+355,3865,J. H. Campbell Generating Complex,468.2399955311392,468.24,1560.8,0.004174,coal,1,,1710,ST,,eia860_plant_id,"EIA plant 1710: ST 1,561 MW"
+356,4353,Alpena Cement Plant,4.719999044457615,4.72,47.2,0.000252,oil,1,,50305,ST,,eia860_plant_id,EIA plant 50305: ST 47 MW
+357,3795,Superior Generation Plant,5.199999044636967,5.2,52.0,0.000278,oil,1,,1744,GT,,eia860_plant_id,EIA plant 1744: GT 64 MW
+359,4447,Blue Water Energy Center,253.47999773266903,253.48,1267.4,0.008134,gas,1,,62192,CC,,eia860_plant_id,EIA plant 62192: CT 789 MW; CA 479 MW
+360,3934,Vestaburg Power Plant,2.369999043431706,2.37,23.7,0.000127,oil;gas,1,,1881,GT,,eia860_plant_id,EIA plant 1881: GT 24 MW
+362,4189,Riley Generating Station,1.999999237485328,2.0,10.0,6.4e-05,gas,1,,56503,IC,,eia860_plant_id,EIA plant 56503: IC 10 MW
+363,9378,Placid 12,1.3499990426611086,1.35,13.5,7.2e-05,oil,1,,1737,IC,,eia860_plant_id,EIA plant 1737: IC 14 MW
+365,4013,Kent County Waste to Energy Facility,5.39999934478726,5.4,18.0,7.7e-05,waste,1,,50860,ST,,eia860_plant_id,EIA plant 50860: ST 18 MW
+366,4100,Cadillac Renewable Energy,8.799999188002387,8.8,44.0,0.000188,biomass,1,,54415,ST,,eia860_plant_id,EIA plant 54415: ST 44 MW
+367,4004,Northeast Power Plant,12.979999046070684,12.98,129.8,0.000694,oil;gas,1,,1734,GT,,eia860_plant_id,EIA plant 1734: GT 114 MW
+368,3861,Greenwood Solar Farm,-1.1902491299373205e-07,0.0,0.988,0.0,solar,1,,60019,PV,0.52,eia860_plant_id,EIA plant 60019: PV 1 MW
+369,3889,Macbeth Solar,-1.3006763675826826e-07,0.0,10.4,0.0,solar,1,,65346,PV,0.52,eia860_plant_id,EIA plant 65346: PV 20 MW
+380,4151,Delta Energy Park,52.63999925895847,52.64,263.2,0.001689,gas,1,,63259,CC,,eia860_plant_id,EIA plant 63259: CT 116 MW; CA 89 MW; GT 58 MW [mixed]
+382,3928,,-1.1585937768364497e-07,0.0,52.0,0.0,solar,1,,,PV,0.52,fuel_implied,fuel 'solar' implies PV
+383,4432,Indeck Niles Energy Center,234.879997921268,234.88,1174.4,0.007537,gas,1,,55460,CC,,eia860_plant_id,EIA plant 55460: CT 774 MW; CA 401 MW
+385,3925,,-1.1504128799368893e-07,0.0,52.0,0.0,solar,1,,,PV,0.52,fuel_implied,fuel 'solar' implies PV
+388,3605,National Energy of Lincoln Power Plant,3.599999184380549,3.6000000000000005,18.0,7.7e-05,biomass,1,,,ST,,eia860_name_match,"EIA plant 50772 (name 'lincoln, national', 0.2 km): ST 20 MW"
+389,3957,EES Coke Plant,155.9999986486221,156.0,520.0,0.00139,coal,1,,,ST,,eia860_location_size,"EIA plant 1740 (1.1 km, 651 MW vs pmax 520 MW): ST 651 MW [retired units]"
+390,4104,George Johnson Power Plant,5.09999904456979,5.1,51.0,0.000273,oil;gas,1,,1877,GT,,eia860_plant_id,EIA plant 1877: GT 50 MW; IC 1 MW [mixed]
+391,4020,,-1.189374504005515e-07,0.0,52.0,0.0,solar,1,,,PV,0.52,fuel_implied,fuel 'solar' implies PV
+393,3842,,-1.301491508820064e-07,0.0,52.0,0.0,solar,1,,,PV,0.52,fuel_implied,fuel 'solar' implies PV
+394,4220,,-1.3014915088049805e-07,0.0,52.0,0.0,solar,1,,,PV,0.52,fuel_implied,fuel 'solar' implies PV
+395,4225,Echo Wind Park,-1.197461952717633e-07,0.0,93.96,0.0,wind,1,,58121,WT,0.58,eia860_plant_id,EIA plant 58121: WT 162 MW
+397,4241,Lake Winds Energy Park,-1.300675767919422e-07,0.0,58.46399999999999,0.0,wind,1,,57984,WT,0.58,eia860_plant_id,EIA plant 57984: WT 101 MW
+398,3930,Hancock Power Plant,24.319999252734043,24.32,121.6,0.00078,gas,1,,1730,GT,,eia860_plant_id,EIA plant 1730: GT 122 MW
+399,3922,,-1.1491443326115304e-07,0.0,52.0,0.0,solar,1,,60018,PV,0.52,eia860_2018_plant_id,EIA plant 60018 (EIA-860 2018): PV 1 MW
+400,4458,Electric City Solar,3.483003199374038e-07,0.0,7.800000000000002,0.0,solar,1,,64097,PV,0.52,eia860_plant_id,EIA plant 64097: PV 15 MW
+401,3774,Belle River Energy Center,499.3199952216689,499.32,1664.4,0.004451,coal;gas,1,,6034,ST,,eia860_plant_id,"EIA plant 6034: ST 1,395 MW; GT 256 MW [mixed]"
+402,5152,Chiller Plant 2,19.999999683635647,20.0,100.0,0.000642,gas,1,,,,,,
+403,4820,Fontana Dam Powerhouse,201.2437036834829,0.0,254.7,0.002043,hydro,1,,2779,HY,,eia860_plant_id,EIA plant 2779: HY 255 MW
+404,4758,Mayo Generating Plant,228.9599981577858,228.96,763.2,0.002041,coal,1,,6250,ST,,eia860_plant_id,EIA plant 6250: ST 763 MW
+405,4919,Sherwood H Smith Jr Energy Complex,448.9599963656066,448.9599999999999,2244.8,0.014406,gas,1,,7805,CC,,eia860_plant_id,EIA plant 7805: GT 997 MW; CT 781 MW; CA 467 MW [mixed]
+406,4936,Hamlet Generating Facility,68.75999974259824,68.76,343.8,0.002206,gas,1,,56292,GT,,eia860_plant_id,EIA plant 56292: GT 344 MW
+407,4981,Rockingham County CT Station,195.4999988471052,195.5,977.5,0.006273,gas,1,,55116,GT,,eia860_plant_id,EIA plant 55116: GT 978 MW
+408,4610,Plant Rowan,238.3999984308097,238.4,1192.0,0.00765,gas,1,,7826,GT,,eia860_plant_id,EIA plant 7826: GT 598 MW; CT 399 MW; CA 195 MW [mixed]
+409,5367,Apple Data Center PV,10.92000027656721,0.0,10.92,0.0,solar,1,,57994,PV,0.52,eia860_plant_id,EIA plant 57994: PV 21 MW
+410,4542,Bridgewater Power Plant,27.69999793531569,0.0,27.7,0.000222,hydro,1,,2719,HY,,eia860_plant_id,EIA plant 2719: HY 28 MW
+411,5053,Rosemary Power Station,17.999999052796042,18.0,180.0,0.000963,oil,1,,50555,CC,,eia860_plant_id,EIA plant 50555: CT 126 MW; CA 54 MW
+412,4547,Rhodhiss Dam,25.49999793536158,0.0,25.5,0.000205,hydro,1,,2730,HY,,eia860_plant_id,EIA plant 2730: HY 26 MW
+413,5295,Belews Creek Steam Station,747.359993005617,747.36,2491.2,0.006662,coal,1,,8042,ST,,eia860_plant_id,"EIA plant 8042: ST 2,491 MW [EIA fuel differs: NG]"
+414,4937,James E. Rogers Energy Complex,459.1499958742489,459.15,1530.5,0.004093,coal,1,,2721,ST,,eia860_plant_id,EIA plant 2721: ST 210 MW [retired units]
+415,5034,Blewett Falls Hydroelectric Plant,24.59999792307624,0.0,24.6,0.000197,hydro,1,,2707,HY,,eia860_plant_id,EIA plant 2707: HY 25 MW
+416,5216,Blewett Falls Plant,6.999999050856314,7.000000000000001,70.0,0.000374,oil,1,,2707,GT,,eia860_plant_id,EIA plant 2707: GT 70 MW
+417,4895,Dan River Combined Cycle Station,139.57999938630735,139.58,697.9,0.004479,gas,1,,2723,CC,,eia860_plant_id,EIA plant 2723: CT 371 MW; CA 327 MW
+418,4581,Hiwassee Dam Powerhouse,116.65485995354771,0.0,165.6,0.001328,hydro,1,,2780,PS,,eia860_plant_id,EIA plant 2780: PS 95 MW; HY 71 MW [mixed]
+419,4593,Cleveland County Generating Facility,147.19999931356764,147.2,736.0,0.004723,gas,1,,57029,GT,,eia860_plant_id,EIA plant 57029: GT 736 MW
+420,5281,H.F. Lee Combined Cycle Plant,213.59999867064937,213.6,1068.0,0.006854,gas,1,,58215,CC,,eia860_plant_id,EIA plant 58215: CT 663 MW; CA 405 MW
+421,4947,Wayne County Plant,195.93999884136005,195.94,979.7,0.006287,gas,1,,7538,GT,,eia860_plant_id,EIA plant 7538: GT 980 MW
+422,4912,SunEdison LV Sutton Plant Site,0.624000275508494,0.0,0.624,0.0,solar,1,,56938,PV,0.52,eia860_plant_id,EIA plant 56938: PV 1 MW
+423,4862,Harris Nuclear Plant,796.7081833445948,475.4500000000001,950.9,0.000509,nuclear,1,,6015,ST,,eia860_plant_id,EIA plant 6015: ST 951 MW
+424,4775,"Laurinburg Solar, LLC (Heelstone)",1.0400002756582811,0.0,1.04,0.0,solar,1,,60200,PV,0.52,eia860_plant_id,EIA plant 60200: PV 2 MW
+425,5491,Asheville Power Plant,202.2999986503524,202.3,1011.5,0.006491,gas,1,,2706,CC,,eia860_plant_id,EIA plant 2706: GT 424 MW; CT 382 MW; CA 206 MW [mixed]
+426,4703,Cowans Ford Hydroelectric Station,350.00000043557634,0.0,350.0,0.002808,hydro,1,,2722,HY,,eia860_plant_id,EIA plant 2722: HY 350 MW
+427,5529,Santeetlah Hydroelectric,35.55540825680361,0.0,45.0,0.000361,hydro,1,,54898,HY,,eia860_plant_id,EIA plant 54898: HY 45 MW
+429,5122,Railroad Solar Farm 2,2.600000275610023,0.0,2.6,0.0,solar,1,,61095,PV,0.52,eia860_plant_id,EIA plant 61095: PV 5 MW
+433,5172,,52.000000276148015,0.0,52.0,0.0,solar,1,,,PV,0.52,fuel_implied,fuel 'solar' implies PV
+434,4805,Falls Hydro,31.39999793055995,0.0,31.4,0.000252,hydro,1,,54895,HY,,eia860_plant_id,EIA plant 54895: HY 31 MW
+436,5060,Metropolitan Sewerage District Power Plant,2.3999891812201053,0.0,2.4,1.9e-05,hydro,1,,10181,HY,,eia860_plant_id,EIA plant 10181: HY 2 MW
+437,5040,Lincoln Combustion Turbine Station,350.7199973327441,350.72,1753.5999999999997,0.011254,gas,1,,7277,GT,,eia860_plant_id,"EIA plant 7277: GT 2,156 MW"
+438,4780,Buck Combined Cycle Station,139.57999938618437,139.58,697.9,0.004479,gas,1,,2720,CC,,eia860_plant_id,EIA plant 2720: CT 371 MW; CA 327 MW
+439,4658,Nantahala Hydro Power Plant,34.133191173043926,0.0,43.2,0.000347,hydro,1,,2747,HY,,eia860_plant_id,EIA plant 2747: HY 43 MW
+440,5323,Gastonia Solar Center,2.236000276545877,0.0,2.236,0.0,solar,1,,60359,PV,0.52,eia860_plant_id,EIA plant 60359: PV 4 MW
+441,5175,Catawba Solar LLC,1.0400002764923346,0.0,1.04,0.0,solar,1,,60800,PV,0.52,eia860_plant_id,EIA plant 60800: PV 2 MW
+442,5050,Anson County Generation Facility,68.75999974296263,68.76,343.8,0.002206,gas,1,,56249,GT,,eia860_plant_id,EIA plant 56249: GT 344 MW
+445,5219,Two Mile Solar,2.600000274604005,0.0,2.6,0.0,solar,1,,59427,PV,0.52,eia860_plant_id,EIA plant 59427: PV 5 MW
+446,4625,Chiller Plant 3,19.99999968363138,20.0,100.0,0.000642,gas,1,,,,,,
+447,4551,G.G. Allen Steam Plant,130.55999912852707,130.56,435.2000000000001,0.001164,coal,1,,2718,ST,,eia860_plant_id,"EIA plant 2718: ST 1,148 MW [retired units]"
+449,4774,Shannon Farm,2.6000002756118445,0.0,2.6,0.0,solar,1,,58323,PV,0.52,eia860_plant_id,EIA plant 58323: PV 5 MW
+450,4821,Marshville Farm,2.600000276410212,0.0,2.6,0.0,solar,1,,58335,PV,0.52,eia860_plant_id,EIA plant 58335: PV 5 MW
+451,4877,McGuire Nuclear Station,2440.59990271027,1220.3,2440.6,0.001305,nuclear,1,,6038,ST,,eia860_plant_id,"EIA plant 6038: ST 2,441 MW"
+452,5297,Kings Mountain Energy Center,108.77999968052686,108.78000000000002,543.9,0.003491,gas,1,,59325,CC,,eia860_plant_id,EIA plant 59325: CT 310 MW; CA 234 MW
+453,4807,Laurinburg Farm,2.6000002756627203,0.0,2.6,0.0,solar,1,,61091,PV,0.52,eia860_plant_id,EIA plant 61091: PV 5 MW
+454,4807,Progress Manis I Solar,0.5200002756635269,0.0,0.52,0.0,solar,1,,58529,PV,0.52,eia860_plant_id,EIA plant 58529: PV 2 MW
+457,4695,Williamston West Farm,2.5480002747815127,0.0,2.5480000000000005,0.0,solar,1,,60484,PV,0.52,eia860_plant_id,EIA plant 60484: PV 5 MW
+458,4946,ESA Selma Solar,0.936000275439238,0.0,0.936,0.0,solar,1,,59956,PV,0.52,eia860_plant_id,EIA plant 59956: PV 2 MW
+459,4790,Charlotte Solar,2.600000276556692,0.0,2.6,0.0,solar,1,,58722,PV,0.52,eia860_plant_id,EIA plant 58722: PV 5 MW
+460,4490,Neuse River Solar Farm,0.5720002754041369,0.0,0.5720000000000001,0.0,solar,1,,58524,PV,0.52,eia860_plant_id,EIA plant 58524: PV 1 MW
+461,5032,Boaz Farm Solar,2.600000275762043,0.0,2.6,0.0,solar,1,,61157,PV,0.52,eia860_plant_id,EIA plant 61157: PV 5 MW
+462,4862,Shearon Harris Nuclear Power Plant,772.574122971766,464.0,928.0,0.000496,nuclear,1,,,ST,,eia860_name_match,"EIA plant 6015 (name 'harris', 0.2 km): ST 951 MW"
+463,4945,Angier Solar Farm,2.6000002756018663,0.0,2.6,0.0,solar,1,,58867,PV,0.52,eia860_plant_id,EIA plant 58867: PV 5 MW
+464,4610,Woodleaf Solar Facility,3.120000276515196,0.0,3.12,0.0,solar,1,,62304,PV,0.52,eia860_plant_id,EIA plant 62304: PV 6 MW
+465,4894,Gaston Power Plant,177.59999867343,0.0,177.6,0.001425,hydro,1,,2756,HY,,eia860_plant_id,EIA plant 2756: HY 178 MW
+466,4657,Cheoah Power Plant,110.61686759870273,0.0,140.0,0.001123,hydro,1,,54899,HY,,eia860_plant_id,EIA plant 54899: HY 140 MW
+467,4689,Walters Power Plant,107.99998888022957,0.0,108.0,0.000866,hydro,1,,2715,HY,,eia860_plant_id,EIA plant 2715: HY 108 MW
+469,4801,High Rock Hydro,32.999997931640564,0.0,33.0,0.000265,hydro,1,,54896,HY,,eia860_plant_id,EIA plant 54896: HY 33 MW
+470,5378,Lookout Shoals Dam,25.7999979361104,0.0,25.8,0.000207,hydro,1,,2726,HY,,eia860_plant_id,EIA plant 2726: HY 26 MW
+471,4644,Mountain Island Dam,59.99999793510688,0.0,60.0,0.000481,hydro,1,,2728,HY,,eia860_plant_id,EIA plant 2728: HY 60 MW
+472,5226,International Paper Riegelwood Mill Power Plant,10.299999360843197,10.3,51.5,0.00022,biomass,1,,54656,ST,,eia860_plant_id,EIA plant 54656: ST 84 MW
+473,4912,Sutton Combined Cycle Plant,170.1999990908792,170.2,851.0,0.005461,gas,1,,58697,CC,,eia860_plant_id,EIA plant 58697: CT 442 MW; CA 288 MW; GT 121 MW [mixed]
+474,5422,Panda Solar NC 3,1.0400002756580526,0.0,1.04,0.0,solar,1,,62121,PV,0.52,eia860_plant_id,EIA plant 62121: PV 2 MW
+475,5397,,2.600000275485255,0.0,2.6,0.0,solar,1,,59375,PV,0.52,eia860_plant_id,EIA plant 59375: PV 2 MW
+476,5022,Plott Hound Solar,2.6000002753837763,0.0,2.6,0.0,solar,1,,63015,PV,0.52,eia860_plant_id,EIA plant 63015: PV 5 MW
+477,4714,Marshall Dam,4.999989242842632,0.0,5.0,4e-05,hydro,1,,2710,HY,,eia860_plant_id,EIA plant 2710: HY 5 MW
+478,4671,KapStone Kraft Paper Power Plant,5.659999351471,5.66,28.300000000000004,0.000121,biomass,1,,50254,ST,,eia860_plant_id,EIA plant 50254: ST 28 MW
+480,4892,Domtar Paper Power Plant,22.79999937340155,22.8,114.0,0.000488,biomass,1,,50189,ST,,eia860_plant_id,EIA plant 50189: ST 114 MW
+481,4679,Roanoke Rapids Power Plant,99.99999789899329,0.0,100.0,0.000802,hydro,1,,2758,HY,,eia860_plant_id,EIA plant 2758: HY 100 MW
+482,5219,Two Mile Desert Project,8.424000274603864,0.0,8.424,0.0,solar,1,,60510,PV,0.52,eia860_plant_id,EIA plant 60510: PV 16 MW
+483,5290,Aulander Hwy 42 Solar,2.6000002745600086,0.0,2.6,0.0,solar,1,,63332,PV,0.52,eia860_plant_id,EIA plant 63332: PV 5 MW
+487,4792,Old Caroleen Solar Farm,1.0400002765569936,0.0,1.04,0.0,solar,1,,61534,PV,0.52,eia860_plant_id,EIA plant 61534: PV 2 MW
+489,4778,Misenheimer Solar Farm,2.6000002764030903,0.0,2.6,0.0,solar,1,,59577,PV,0.52,eia860_plant_id,EIA plant 59577: PV 5 MW
+490,5348,Rockwell Solar,1.820000276503094,0.0,1.82,0.0,solar,1,,58668,PV,0.52,eia860_plant_id,EIA plant 58668: PV 4 MW
+492,5136,Tillery Dam,83.9999979268194,0.0,84.0,0.000674,hydro,1,,2714,HY,,eia860_plant_id,EIA plant 2714: HY 84 MW
+493,4724,Huntersville Delivery No 2,0.2199990453730882,0.22,2.2,1.2e-05,oil,1,,56550,IC,,eia860_plant_id,EIA plant 56550: IC 2 MW
+495,5368,Apple Data Center - Fuel Cell 1&2,2.099999337932268,2.1,10.5,4.5e-05,biogas,1,,58264,FC,,eia860_plant_id,EIA plant 58264: FC 10 MW [retired units]
+496,5001,Weatherspoon Plant,16.299999052589374,16.3,163.0,0.000872,oil,1,,2716,GT,,eia860_plant_id,EIA plant 2716: GT 163 MW
+497,4776,Old Cedar Solar Energy Storage,2.7215036502072173e-06,0.0,2.3,1.8e-05,battery;solar,1,,64522,BA,,eia860_plant_id,EIA plant 64522: BA 1 MW; PV 1 MW [mixed]
+498,4939,Brunswick Nuclear Generating Station,1975.4852764396985,1001.6,2003.2,0.001071,nuclear,1,,6014,ST,,eia860_plant_id,"EIA plant 6014: ST 2,003 MW"
+499,5388,Manway Solar Farm,2.600000275485255,0.0,2.6,0.0,solar,1,,59575,PV,0.52,eia860_plant_id,EIA plant 59575: PV 5 MW
+501,4784,West Salisbury Solar Farm,2.60000027660788,0.0,2.6,0.0,solar,1,,59111,PV,0.52,eia860_plant_id,EIA plant 59111: PV 5 MW
+502,5027,Bayboro Solar Farm,2.600000274987788,0.0,2.6,0.0,solar,1,,61528,PV,0.52,eia860_plant_id,EIA plant 61528: PV 5 MW
+503,5030,PCS Phosphate Cogen,16.200001704798478,16.2,54.0,0.000231,waste_heat,1,,50509,ST,,eia860_plant_id,EIA plant 50509: ST 54 MW
+507,4505,Oxford Dam,35.9999979364688,0.0,36.0,0.000289,hydro,1,,2729,HY,,eia860_plant_id,EIA plant 2729: HY 36 MW
+508,4500,Haw River Hydro,1.4999979294297674,0.0,1.5,1.2e-05,hydro,1,,10258,HY,,eia860_plant_id,EIA plant 10258: HY 2 MW
+509,4769,ABD Solar Farms,2.6000002760509537,0.0,2.6,0.0,solar,1,,61525,PV,0.52,eia860_plant_id,EIA plant 61525: PV 5 MW
+510,4543,Morganton Station 5,0.1799990453731843,0.18,1.8000000000000005,1e-05,oil,1,,56344,IC,,eia860_plant_id,EIA plant 56344: IC 2 MW
+512,5025,Tate Solar,2.6000002751881586,0.0,2.6,0.0,solar,1,,60160,PV,0.52,eia860_plant_id,EIA plant 60160: PV 5 MW
+513,4817,1001 Ebenezer Church Solar,2.600000276696931,0.0,2.6,0.0,solar,1,,63444,PV,0.52,eia860_plant_id,EIA plant 63444: PV 5 MW
+515,5398,Hall Solar Energy Storage,2.3400002754852776,0.0,2.34,0.0,solar;battery,1,,64508,BA,,eia860_plant_id,EIA plant 64508: BA 2 MW; PV 2 MW [mixed]
+516,5399,Ludie Brown Solar Energy Storage,2.3400002754852776,0.0,2.34,0.0,solar;battery,1,,64514,BA,,eia860_plant_id,EIA plant 64514: BA 2 MW; PV 2 MW [mixed]
+517,4936,Hamlet Solar Energy Storage,52.00000027571497,0.0,52.0,0.0,solar;battery,1,,64512,PV,,eia860_plant_id,EIA plant 64512: PV 0 MW; BA 0 MW [mixed]
+518,4725,ESA Albemarle NC Solar,1.0400002763027267,0.0,1.04,0.0,solar,1,,66718,PV,0.52,eia860_plant_id,EIA plant 66718: PV 2 MW
+521,5182,,52.00000027647778,0.0,52.0,0.0,solar,1,,,PV,0.52,fuel_implied,fuel 'solar' implies PV
+522,4644,,52.000000276555305,0.0,52.0,0.0,solar,1,,,PV,0.52,fuel_implied,fuel 'solar' implies PV
+523,4692,,52.000000122999225,0.0,52.0,0.0,solar,1,,,PV,0.52,fuel_implied,fuel 'solar' implies PV
+524,5388,,52.00000027548507,0.0,52.0,0.0,solar,1,,,PV,0.52,fuel_implied,fuel 'solar' implies PV
+525,4782,,52.000000276486006,0.0,52.0,0.0,solar,1,,,PV,0.52,fuel_implied,fuel 'solar' implies PV
+529,9486,Roxboro Steam Electric Plant,767.4599928048548,767.46,2558.2,0.006841,coal,1,,2712,ST,,eia860_plant_id,"EIA plant 2712: ST 2,558 MW"
+530,4796,Carter PV1,2.600000275593067,0.0,2.6,0.0,solar,1,,59156,PV,0.52,eia860_plant_id,EIA plant 59156: PV 5 MW
+531,4573,Erwin Solar Farm,2.6000002756018663,0.0,2.6,0.0,solar,1,,58859,PV,0.52,eia860_plant_id,EIA plant 58859: PV 5 MW
+534,5209,Bakatsias Solar,2.600000276239162,0.0,2.6,0.0,solar,1,,61527,PV,0.52,eia860_plant_id,EIA plant 61527: PV 5 MW
+535,5200,SunEnergy1-Scotland Neck,1.5600002745560666,0.0,1.56,0.0,solar,1,,59898,PV,0.52,eia860_plant_id,EIA plant 59898: PV 3 MW
+537,4517,Bradley PV1,2.600000274555932,0.0,2.6,0.0,solar,1,,59154,PV,0.52,eia860_plant_id,EIA plant 59154: PV 5 MW
+538,4793,Rutherford Solar Farm,38.89600027655829,0.0,38.896,0.0,solar,1,,59589,PV,0.52,eia860_plant_id,EIA plant 59589: PV 75 MW
+539,4948,Speedway Solar,11.75200027637149,0.0,11.752,0.0,solar,1,,62821,PV,0.52,eia860_plant_id,EIA plant 62821: PV 23 MW
+540,4540,Cline Solar Farm,2.600000276569819,0.0,2.6,0.0,solar,1,,59929,PV,0.52,eia860_plant_id,EIA plant 59929: PV 5 MW
+541,5035,Pine Valley Solar Farm,2.6000002758019343,0.0,2.6,0.0,solar,1,,60298,PV,0.52,eia860_plant_id,EIA plant 60298: PV 5 MW
+544,4809,Mayberry Solar,0.6240002766319049,0.0,0.624,0.0,solar,1,,57321,PV,0.52,eia860_plant_id,EIA plant 57321: PV 1 MW
+547,5052,Battleboro Farm,2.704000275026534,0.0,2.704,0.0,solar,1,,60369,PV,0.52,eia860_plant_id,EIA plant 60369: PV 5 MW
+550,4961,1009 Yadkin Solar,2.5480002766418983,0.0,2.5480000000000005,0.0,solar,1,,63445,PV,0.52,eia860_plant_id,EIA plant 63445: PV 5 MW
+552,5052,"SoINCPower5, LLC",2.6000002750265425,0.0,2.6,0.0,solar,1,,59857,PV,0.52,eia860_plant_id,EIA plant 59857: PV 5 MW
+555,4489,Duke Energy Complex (Wayne County & HF Lee),9.999999236411204,10.0,100.0,0.000267,,1,,,GT,,eia860_name_match,"EIA plant 7538 (name 'wayne', 0.4 km): GT 980 MW"
+556,4750,Brick City Solar,2.600000275485255,0.0,2.6,0.0,solar,1,,66710,PV,0.52,eia860_plant_id,EIA plant 66710: PV 5 MW
+557,5782,Burlington Generating Station,-6.427986085919538e-07,0.0,60.5,0.000453,gas_turbine,1,2399.0,2399,GT,,gridsfm,
+558,5595,Kearny Generating Station,-6.428502981148455e-07,0.0,60.5,0.000453,gas_turbine,1,2404.0,2404,GT,,gridsfm,
+559,5592,Essex Generating Station,24.300001522410383,24.3,81.0,0.000347,waste,1,10643.0,2401,ST,,gridsfm,
+561,5766,Sayreville Generating Station,42.39999970409233,42.4,212.0,0.001361,gas,1,,2390,GT,,eia860_plant_id,EIA plant 2390: GT 212 MW
+562,5792,Covanta Camden Energy Recovery Center,5.250001525071715,5.25,17.5,7.5e-05,waste,1,10435.0,10435,ST,,gridsfm,
+563,5573,PSE&G Yardville Solar Farm,1.872000260879508,0.0,1.872,0.0,solar,1,57382.0,57382,PV,0.52,gridsfm,
+565,56,PSEG Salem and Hope Creek Nuclear Generating Stations,1102.0801853383311,585.0,1170.0,0.000626,nuclear,1,2410.0,2410;6118,ST,,gridsfm,
+566,5739,Bergen Generating Station,65.03999961744685,65.04,325.2,0.002087,gas,1,2398.0,2398,CA,,gridsfm,
+567,5714,Red Oak Power,56.0999997245251,56.10000000000001,280.5,0.0018,gas,1,55239.0,55239,CA,,gridsfm,
+569,5591,Kearney Solar Farm,1.3000002606582164,0.0,1.3,0.0,solar,1,57724.0,57724,PV,0.52,gridsfm,
+570,5774,,52.00000026068635,0.0,52.0,0.0,solar,1,,,PV,0.52,fuel_implied,fuel 'solar' implies PV
+571,5774,,52.00000026068635,0.0,52.0,0.0,solar,1,,,PV,0.52,fuel_implied,fuel 'solar' implies PV
+572,5774,,52.00000026068635,0.0,52.0,0.0,solar,1,,,PV,0.52,fuel_implied,fuel 'solar' implies PV
+573,5792,Camden Cogeneration Plant,-6.346135349187893e-07,0.0,95.2,0.000713,gas_turbine,1,10751.0,10751,CT,,gridsfm,
+575,9422,Rutgers Health Sciences Power Plant,2.0504445373988137e-07,0.0,3.5000000000000004,2.6e-05,gas_turbine,1,50411.0,50411,GT,,gridsfm,
+576,5768,Yards Creek Generating Station,150.99999813674435,0.0,151.0,0.001211,hydro,1,6522.0,6522,PS,,gridsfm,
+578,5783,,52.00000026071454,0.0,52.0,0.0,solar,1,,,PV,0.52,fuel_implied,fuel 'solar' implies PV
+579,5831,,52.00000026087923,0.0,52.0,0.0,solar,1,,,PV,0.52,fuel_implied,fuel 'solar' implies PV
+581,5655,Logan Generating Plant,72.6899994158007,72.69,242.3,0.000648,coal,1,,10043,ST,,eia860_2018_plant_id,EIA plant 10043 (EIA-860 2018): ST 242 MW
+582,5581,Parlin Power Plant,26.999999683710413,27.0,135.0,0.000866,gas,1,,50799,CC,,eia860_2023_plant_id,EIA plant 50799 (EIA-860 2023): CT 92 MW; CA 43 MW
+583,5749,Sayreville Floating Solar Array,1.612000260783425,0.0,1.6120000000000003,0.0,solar,1,63185.0,63185,PV,0.52,gridsfm,
+584,5592,Covanta Essex Company,10.470001522410184,10.47,34.9,0.000149,waste,1,10643.0,10643,ST,,gridsfm,
+585,5658,Chambers Cogeneration LP Plant,85.49999941925911,85.5,285.0,0.000762,coal,1,,10566,ST,,eia860_2018_plant_id,EIA plant 10566 (EIA-860 2018): ST 285 MW
+588,5798,Newark Bay Cogeneration Partnership LP,27.23999968413282,27.24,136.2,0.000874,gas,1,,50385,CC,,eia860_2018_plant_id,EIA plant 50385 (EIA-860 2018): CT 110 MW; CA 42 MW
+589,5799,Newark Energy Center,56.99999972620019,56.99999999999999,285.0,0.001829,gas,1,58079.0,58079,CA,,gridsfm,
+590,5646,Forked River Power Plant,-6.506449058716902e-07,0.0,38.4,0.000288,gas_turbine,1,7138.0,7138,GT,,gridsfm,
+592,5749,Sayreville Energy Center,-6.269933157587767e-07,0.0,143.4,0.001074,gas_turbine,1,10308.0,10308,CT,,gridsfm,
+593,5736,ACUA Solar Farm,0.9360002609142366,0.0,0.936,0.0,solar,1,60772.0,60772,PV,0.52,gridsfm,
+594,5703,NAEA Ocean Peaking Power LLC Plant,-6.214010053990774e-07,0.0,191.5,0.001434,gas_turbine,1,55938.0,55938,GT,,gridsfm,
+595,5722,Eagle Point Generation Power Plant,-6.356292192185546e-07,0.0,90.0,0.000674,gas_turbine,1,50561.0,50561,CT,,gridsfm,
+596,9424,Cumberland Energy Center,-6.284820441205276e-07,0.0,131.8,0.000987,gas_turbine,1,5083.0,5083,GT,,gridsfm,
+597,5656,Pedricktown Cogeneration Company LP Power Plant,28.03999968544239,28.04,140.2,0.0009,gas,1,,10099,CC,,eia860_2018_plant_id,EIA plant 10099 (EIA-860 2018): CT 95 MW; CA 45 MW
+598,5708,,52.00000026078311,0.0,52.0,0.0,solar,1,,,PV,0.52,fuel_implied,fuel 'solar' implies PV
+599,5699,West Deptford Energy Station,60.79999951080112,60.8,304.0,0.001951,gas,1,56963.0,56963,CA,,gridsfm,
+603,5699,,-4.846309652295937e-07,0.0,100.0,0.000749,gas_turbine,1,56963.0,,CT,,gridsfm,
+605,9387,Mickleton Station,-6.398157945346549e-07,0.0,71.2,0.000533,gas_turbine,1,8008.0,8008,GT,,gridsfm,
+606,5587,NAEA Lakewood LLC,-6.214010054031215e-07,0.0,191.5,0.001434,gas_turbine,1,55938.0,54640,GT,,gridsfm,
+607,5779,CPV Woodbridge Energy Center,65.49999976915005,65.5,327.5,0.002102,gas,1,57839.0,57839,CA,,gridsfm,
+609,5631,Wheelabrator Gloucester LP,4.200001525524864,4.2,14.000000000000002,6e-05,waste,1,50885.0,50885,ST,,gridsfm,
+611,5787,Colonial Pipeline Allentown Chesterfield,0.9880002608797688,0.0,0.988,0.0,solar,1,63356.0,63356,PV,0.52,gridsfm,
+612,5641,Lebanon Solar,1.0400002606440384,0.0,1.04,0.0,solar,1,57488.0,57488,PV,0.52,gridsfm,
+613,5737,,52.00000026091367,0.0,52.0,0.0,solar,1,,,PV,0.52,fuel_implied,fuel 'solar' implies PV
+614,5736,,52.00000026091367,0.0,52.0,0.0,solar,1,,,PV,0.52,fuel_implied,fuel 'solar' implies PV
+615,5736,,52.00000026091367,0.0,52.0,0.0,solar,1,,,PV,0.52,fuel_implied,fuel 'solar' implies PV
+616,5792,DG Camden LLC Holtec,1.1440002608867477,0.0,1.144,0.0,solar,1,61515.0,61515,PV,0.52,gridsfm,
+617,7379,Warren County Solar,1.0400002606173977,0.0,1.04,0.0,solar,1,,56888,PV,0.52,eia860_plant_id,EIA plant 56888: PV 2 MW
+619,5625,,52.00000026087911,0.0,52.0,0.0,solar,1,,,PV,0.52,fuel_implied,fuel 'solar' implies PV
+620,5625,,52.00000026087911,0.0,52.0,0.0,solar,1,,,PV,0.52,fuel_implied,fuel 'solar' implies PV
+621,5700,Paradise Solar Energy Center,2.600000260925312,0.0,2.6,0.0,solar,1,58569.0,58569,PV,0.52,gridsfm,
+622,5678,DSM Nutritional Products Solar,5.200000260625791,0.0,5.2,0.0,solar,1,62713.0,62713,PV,0.52,gridsfm,
+623,5581,Parlin Solar LLC,0.6760002607838941,0.0,0.676,0.0,solar,1,59544.0,59544,PV,0.52,gridsfm,
+624,5792,CCMUA,0.7800002608869705,0.0,0.78,0.0,solar,1,59248.0,59248,PV,0.52,gridsfm,
+625,9389,L'Oreal Franklin,0.520000260731419,0.0,0.52,0.0,solar,1,60765.0,60765,PV,0.52,gridsfm,
+626,5613,CCG Marketing,0.7800002606574588,0.0,0.78,0.0,solar,1,62616.0,62616,PV,0.52,gridsfm,
+627,5798,,0.7800002606585918,0.0,0.78,0.0,solar,1,65280.0,65280,PV,0.52,gridsfm,
+628,5743,,0.7800002606584683,0.0,0.78,0.0,solar,1,65289.0,65289,PV,0.52,gridsfm,
+629,5644,Junction Road,2.288000260714761,0.0,2.2880000000000003,0.0,solar,1,60265.0,60265,PV,0.52,gridsfm,
+630,2693,Miami Fort Station,167.30999867484272,167.31,557.7,0.001491,coal,1,2832.0,2832,ST,,gridsfm,
+631,6115,Darby Generating Station,-6.596905180800982e-07,0.0,94.0,0.000704,gas_turbine,1,55247.0,55247,GT,,gridsfm,
+632,6579,Madison Generating Station,-6.944133353397917e-07,0.0,86.5,0.000648,gas_turbine,1,55110.0,55110,GT,,gridsfm,
+633,6101,Woodsdale Generating Station,-8.09451005297017e-07,0.0,95.3,0.000714,gas_turbine,1,7158.0,7158,GT,,gridsfm,
+634,5932,Sammis Power Plant,170.64999835144368,170.65,1706.5000000000002,0.009126,oil;coal,1,,2866,ST,,eia860_2023_plant_id,"EIA plant 2866 (EIA-860 2023): ST 2,456 MW; IC 12 MW [mixed, retired units]"
+635,5885,Kyger Creek Power Plant,65.18999943149534,65.19,217.3,0.000581,coal,1,2876.0,2876,ST,,gridsfm,
+638,6314,Hanging Rock Energy Facility,63.419999862841934,63.42,317.1,0.002035,gas,1,55736.0,55736,CA,,gridsfm,
+639,2815,W. H. Zimmer Generating Station,427.6799960973618,427.68,1425.6,0.003812,coal,1,,6019,ST,,eia860_2018_plant_id,"EIA plant 6019 (EIA-860 2018): ST 1,426 MW"
+640,5972,Rolling Hills Generating Station,-6.100502684997815e-07,0.0,195.5,0.001464,gas_turbine,1,55401.0,55401,GT,,gridsfm,
+641,6425,Dresden Energy Facility,56.09999976056898,56.10000000000001,280.5,0.0018,gas,1,55350.0,55350,CA,,gridsfm,
+642,6466,TroyEnergy,-6.521618740163685e-07,0.0,198.9,0.001489,gas_turbine,1,55348.0,55348,GT,,gridsfm,
+643,6619,Davis-Besse Nuclear Power Station,462.6000044561074,462.6,925.2,0.000495,nuclear,1,6149.0,6149,ST,,gridsfm,
+644,5901,"Waterford Power, LLC",79.7999998122681,79.8,399.0,0.002561,gas,1,55503.0,55503,CA,,gridsfm,
+645,6484,Auglaize Hydro,9.845350413675586e-06,0.0,3.6000000000000005,2.9e-05,hydro,1,,7657,HY,,eia860_plant_id,EIA plant 7657: HY 4 MW
+647,6570,James M. Gavin Power Plant,389.9999965873451,390.0,1300.0,0.003476,coal,1,8102.0,8102,ST,,gridsfm,
+648,6659,Montpelier Power Plant,0.1799990448062412,0.18,1.8000000000000005,1e-05,oil,1,7791.0,7791,IC,,gridsfm,
+649,6473,Bowling Green Generating Station,-6.825078402016826e-07,0.0,33.0,0.000247,gas_turbine,1,55262.0,55262,GT,,gridsfm,
+650,6363,Perry Nuclear Power Plant,1046.415833669198,655.8,1311.6,0.000701,nuclear,1,6020.0,6020,ST,,gridsfm,
+651,6677,Cardinal Plant,194.99999850805625,195.0,650.0,0.001738,coal,1,2828.0,2828,ST,,gridsfm,
+653,6650,Greenville Electric Generating Station,-6.891436854498369e-07,0.0,59.0,0.000442,gas_turbine,1,55228.0,55228,GT,,gridsfm,
+654,1027,Robert P. Mone Generating Station,-6.857401221493397e-07,0.0,198.9,0.001489,gas_turbine,1,7872.0,7872,GT,,gridsfm,
+655,6077,Middletown Energy Center,-4.420769326770087e-07,0.0,310.2,0.002323,gas_turbine,1,59326.0,59326,CT,,gridsfm,
+656,6383,Fremont Energy Center Power Plant,71.73999960891847,71.74,358.7,0.002302,gas,1,55701.0,55701,CA,,gridsfm,
+657,6340,Niles Generating Station,2.6999990489157386,2.7,27.0,0.000144,oil,1,2861.0,2861,GT,,gridsfm,
+658,6164,Willey Battery Utility,2.212716674839759e-07,0.0,6.0,4.8e-05,battery,1,60660.0,60660,BA,,gridsfm,
+659,6031,Bay Shore Generating Facility,17.09999905198006,17.1,171.0,0.000915,oil,1,2878.0,2878,ST,,gridsfm,
+660,6146,O. H. Hutchings Station,-6.941746088770814e-07,0.0,32.6,0.000244,gas_turbine,1,2848.0,2848,GT,,gridsfm,
+661,6431,Orrville,7.499999365222464,7.5,25.0,6.7e-05,coal,1,2935.0,2935,ST,,gridsfm,
+662,6432,DG AMP Solar Orrville 3,1.1960002320298648,0.0,1.196,0.0,solar,1,61436.0,61436,PV,0.52,gridsfm,
+663,6407,Seville Generating Station,0.179999045156124,0.18,1.8000000000000005,1e-05,oil,1,7919.0,7919,IC,,gridsfm,
+664,5842,Richland Gas Power Plant,-6.761500407320714e-07,0.0,135.0,0.001011,gas_turbine,1,2880.0,2880,GT,,gridsfm,
+665,6519,Napoleon Peaking Station,-6.893427405231674e-07,0.0,33.0,0.000247,gas_turbine,1,55264.0,55264,GT,,gridsfm,
+667,6685,"Clean Energy Future - Lordstown, LLC",67.99999984172277,68.0,340.0,0.002182,gas,1,60376.0,60376,CA,,gridsfm,
+668,6519,AMP Napoleon Solar Facility,1.8200000168308428,0.0,1.82,0.0,solar,1,58082.0,58082,PV,0.52,gridsfm,
+669,6537,Lordstown Plant Solar Array,1.144000248855538,0.0,1.144,0.0,solar,1,59683.0,59683,PV,0.52,gridsfm,
+670,6248,Oregon Clean Energy Center,80.79999967366479,80.8,404.0,0.002593,gas,1,59764.0,59764,CA,,gridsfm,
+671,6659,,52.000000093734045,0.0,52.0,0.0,solar,1,,,PV,0.52,fuel_implied,fuel 'solar' implies PV
+672,6602,Wapakoneta-Pratt Solar,7.020000114434563,0.0,7.02,0.0,solar,1,65258.0,65258,PV,0.52,gridsfm,
+674,6755,Bryan Solar Field,1.0920000938681735,0.0,1.092,0.0,solar,1,58381.0,58381,PV,0.52,gridsfm,
+675,6690,Northwest Ohio Solar,2.079999961589632,0.0,2.08,0.0,solar,1,59296.0,59296,PV,0.52,gridsfm,
+676,5939,Clinton Battery,3.480410062422611e-07,0.0,10.0,8e-05,battery,1,60297.0,60297,BA,,gridsfm,
+677,6037,Vermillion Power West Lorain Plant,-6.547555824926011e-07,0.0,85.0,0.000636,gas_turbine,1,2869.0,2869,GT,,gridsfm,
+678,6117,Procter & Gamble Cincinnati Plant,2.499999442879726,2.5,12.5,8e-05,gas,1,50456.0,50456,ST,,gridsfm,
+679,6681,Carroll County Energy power station,72.25999973445269,72.26,361.3,0.002319,gas,1,59773.0,59773,CA,,gridsfm,
+680,6432,Orrville Peaking,0.1799990452087433,0.18,1.8000000000000005,1e-05,oil,1,7778.0,7778,IC,,gridsfm,
+681,6684,Carbon Limestone,5.119999344852318,5.12,25.6,0.00011,biogas,1,,56868,IC,,eia860_plant_id,EIA plant 56868: IC 26 MW [retired units]
+682,6701,South Field Energy,-1.0208508428358384e-07,0.0,344.4,0.002579,gas_turbine,1,60356.0,60356,CT,,gridsfm,
+683,6586,Long Ridge Energy Generation,104.37999984236086,104.38,521.9,0.003349,gas,1,61322.0,61322,CS,,gridsfm,
+684,6559,DG AMP Solar Brewster,0.988000243448388,0.0,0.988,0.0,solar,1,61818.0,61818,PV,0.52,gridsfm,
+686,6450,Arcelormittal Cleveland Power Plant,13.999999902037729,14.000000000000002,70.0,0.000449,gas,1,10398.0,10398,ST,,gridsfm,
+689,6288,Sidney Power Plant,0.2699990447519535,0.27,2.7,1.4e-05,oil,1,2852.0,2852,IC,,gridsfm,
+690,6375,Stryker Power Plant,1.899999047752091,1.9,19.0,0.000102,oil,1,2881.0,2881,GT,,gridsfm,
+691,6473,Bowling Green Peaking,-6.829507471079694e-07,0.0,32.0,0.00024,gas_turbine,1,7783.0,7783,GT,,gridsfm,
+692,6519,Napoleon Peaking,0.179999044633632,0.18,1.8000000000000005,1e-05,oil,1,7776.0,7776,IC,,gridsfm,
+693,6476,Shelby Solar Array,0.9880001635611212,0.0,0.988,0.0,solar,1,63390.0,63390,PV,0.52,gridsfm,
+694,6698,Guernsey Power Plant,136.99999947717984,137.0,685.0,0.004396,gas,1,62949.0,62949,CS,,gridsfm,
+695,6344,Clevelandcliffs Warren Power Plant,4.099999601766113,4.1,20.5,0.000132,gas,1,,54207,ST,,eia860_plant_id,EIA plant 54207: ST 13 MW
+696,5842,Unit 4 CTG,-6.761500407320714e-07,0.0,135.0,0.001011,gas_turbine,1,2880.0,,GT,,gridsfm,
+697,5842,Unit 5 CTG,-6.761500407320714e-07,0.0,135.0,0.001011,gas_turbine,1,2880.0,,GT,,gridsfm,
+698,5842,Unit 6 CTG,26.999999537103044,27.0,135.0,0.000866,gas,1,,,,,,
+699,6241,Deactivated,29.99999939294413,30.0,100.0,0.000267,coal,1,,,,,,
+700,6415,,52.00000024989105,0.0,52.0,0.0,solar,1,,,PV,0.52,fuel_implied,fuel 'solar' implies PV
+701,6415,,52.00000024989105,0.0,52.0,0.0,solar,1,,,PV,0.52,fuel_implied,fuel 'solar' implies PV
+702,6415,,52.00000024989105,0.0,52.0,0.0,solar,1,,,PV,0.52,fuel_implied,fuel 'solar' implies PV
+703,6415,,52.00000024989105,0.0,52.0,0.0,solar,1,,,PV,0.52,fuel_implied,fuel 'solar' implies PV
+704,6415,,52.00000024989105,0.0,52.0,0.0,solar,1,,,PV,0.52,fuel_implied,fuel 'solar' implies PV
+705,6415,,52.00000024989105,0.0,52.0,0.0,solar,1,,,PV,0.52,fuel_implied,fuel 'solar' implies PV
+707,6714,,52.00000016562656,0.0,52.0,0.0,solar,1,,,PV,0.52,fuel_implied,fuel 'solar' implies PV
+708,6714,,52.00000016562656,0.0,52.0,0.0,solar,1,,,PV,0.52,fuel_implied,fuel 'solar' implies PV
+709,6714,,52.00000016562656,0.0,52.0,0.0,solar,1,,,PV,0.52,fuel_implied,fuel 'solar' implies PV
+710,6714,,52.00000016562656,0.0,52.0,0.0,solar,1,,,PV,0.52,fuel_implied,fuel 'solar' implies PV
+711,6714,,52.00000016562656,0.0,52.0,0.0,solar,1,,,PV,0.52,fuel_implied,fuel 'solar' implies PV
+712,6714,,52.00000016562656,0.0,52.0,0.0,solar,1,,,PV,0.52,fuel_implied,fuel 'solar' implies PV
+713,6347,,52.00000016562656,0.0,52.0,0.0,solar,1,,,PV,0.52,fuel_implied,fuel 'solar' implies PV
+714,6714,,52.00000016562656,0.0,52.0,0.0,solar,1,,,PV,0.52,fuel_implied,fuel 'solar' implies PV
+715,6714,,52.00000016562656,0.0,52.0,0.0,solar,1,,,PV,0.52,fuel_implied,fuel 'solar' implies PV
+716,6347,,52.00000016562656,0.0,52.0,0.0,solar,1,,,PV,0.52,fuel_implied,fuel 'solar' implies PV
+717,6714,,52.00000016562656,0.0,52.0,0.0,solar,1,,,PV,0.52,fuel_implied,fuel 'solar' implies PV
+718,6347,,52.00000016562656,0.0,52.0,0.0,solar,1,,,PV,0.52,fuel_implied,fuel 'solar' implies PV
+719,6347,,52.00000016562656,0.0,52.0,0.0,solar,1,,,PV,0.52,fuel_implied,fuel 'solar' implies PV
+720,6347,,52.00000016562656,0.0,52.0,0.0,solar,1,,,PV,0.52,fuel_implied,fuel 'solar' implies PV
+721,6463,Bowling Green Energy Storage Project,7.743578630407984e-07,0.0,12.0,9.6e-05,battery,1,65951.0,65951,BA,,gridsfm,
+722,5865,Haviland Plastic Products,0.8699999548697662,0.0,0.8699999999999999,0.0,wind,1,58220.0,58220,WT,0.58,gridsfm,
+723,5853,Zephyr Wind Project - 2.0,0.8700000752644006,0.0,0.8699999999999999,0.0,wind,1,62653.0,62653,WT,0.58,gridsfm,
+724,5853,Zephyr Wind,0.8700000752644006,0.0,0.8699999999999999,0.0,wind,1,60128.0,60128,WT,0.58,gridsfm,
+725,5853,Valfilm Wind Project,0.8700000752644006,0.0,0.8699999999999999,0.0,wind,1,61356.0,61356,WT,0.58,gridsfm,
+726,6197,Avon Lake,213.62999829684745,213.63,712.1,0.001904,coal;oil,1,,2836,ST,,eia860_2018_plant_id,EIA plant 2836 (EIA-860 2018): ST 680 MW; GT 32 MW [mixed]
+727,6712,Ross County Solar,62.3999999882495,0.0,62.40000000000001,0.0,solar,1,,65343,PV,0.52,eia860_plant_id,EIA plant 65343: PV 120 MW
+728,7386,Keystone Generating Station,280.7999976420691,280.8,936.0,0.002503,coal,1,3136.0,3136,ST,,gridsfm,
+729,7196,Limerick Nuclear Power Plant,1071.5328095848893,569.25,1138.5,0.000609,nuclear,1,6105.0,6105,ST,,gridsfm,
+730,7490,Safe Harbor Dam,37.499997639286285,0.0,37.5,0.000301,hydro,1,3175.0,3175,HY,,gridsfm,
+731,7065,York Haven Hydro Station,19.5999976277356,0.0,19.6,0.000157,hydro,1,3117.0,3117,HY,,gridsfm,
+732,7072,Brunner Island Power Station,169.55999868853274,169.56,847.8,0.005441,gas,1,3140.0,3140,ST,,gridsfm,
+733,7385,Conemaugh Generating Station,292.649997516663,292.65,975.5,0.002609,coal,1,3118.0,3118,ST,,gridsfm,
+734,7094,Hunterstown Generating Station,72.1999997586129,72.2,361.0,0.002317,gas,1,55976.0,55976,CA,,gridsfm,
+735,7351,Hunterstown Generating Station,-6.611478470853468e-07,0.0,20.0,0.00015,gas_turbine,1,3110.0,3110,GT,,gridsfm,
+736,7189,Homer City Generating Station,197.9999984570521,198.0,660.0,0.001765,coal,1,3122.0,3122,ST,,gridsfm,
+737,7193,Peach Bottom Power Plant,1414.2524949487836,749.7,1499.4,0.000802,nuclear,1,3166.0,3166,ST,,gridsfm,
+738,7388,York Energy Center,83.91999970665077,83.92,419.6000000000001,0.002693,gas,1,55524.0,55524,CA,,gridsfm,
+739,7200,Handsome Lake Energy Facility,-6.453196719247332e-07,0.0,58.9,0.000441,gas_turbine,1,55233.0,55233,GT,,gridsfm,
+740,6813,Fayette Energy Facility,63.41999973723661,63.42,317.1,0.002035,gas,1,55516.0,55516,CA,,gridsfm,
+741,7252,Calpine Bethlehem Energy Center,39.09999959801779,39.1,195.5,0.001255,gas,1,55690.0,55690,CA,,gridsfm,
+742,7379,Martin's Creek Power Plant,170.09999866631816,170.1,850.5000000000001,0.005458,gas,1,3148.0,3148,ST,,gridsfm,
+743,7380,Lower Mount Bethel PPL Plant,45.71999973286501,45.72,228.6,0.001467,gas,1,55667.0,55667,CA,,gridsfm,
+744,7253,TalenEnergy Martin Creek LLC Allentown,6.399999050603814,6.4,64.0,0.000342,oil,1,,3139,GT,,eia860_plant_id,EIA plant 3139: GT 64 MW [retired units]
+745,7664,Titus,1.79999904823008,1.8000000000000005,18.0,9.6e-05,oil,1,3115.0,3115,GT,,gridsfm,
+746,7284,,9.999999234886852,10.0,100.0,0.000267,,1,,,,,,
+747,6066,Beaver Valley Nuclear Generating Station,792.1501195367741,461.7,923.4,0.000494,nuclear,1,6040.0,6040,ST,,gridsfm,
+749,5683,Portland Generating Station,15.599999052419436,15.6,156.0,0.000834,oil,1,3113.0,3113,GT,,gridsfm,
+750,6854,Muddy Run Pumped Storage Facility,133.99999797688625,0.0,134.0,0.001075,hydro,1,3164.0,3164,PS,,gridsfm,
+751,7205,Seneca Pumped Storage Generating Station,205.89999860203423,0.0,205.9,0.001652,hydro,1,8225.0,8225,PS,,gridsfm,
+752,7133,Susquehanna Steam Electric Station,1187.7090575136049,633.0,1266.0,0.000677,nuclear,1,6103.0,6103,ST,,gridsfm,
+753,7228,TalenEnergy Montour Power Plant,178.59999864143364,178.6,893.0,0.005731,gas,1,3149.0,3149,ST,,gridsfm,
+754,7348,Scrubgrass Generating Plant,28.40999939406163,28.410000000000004,94.7,0.000253,coal,1,50974.0,50974,ST,,gridsfm,
+755,7360,Eddystone Generating Station,78.19999973439359,78.2,391.0,0.002509,gas,1,3161.0,3161,ST,,gridsfm,
+756,7151,Liberty Electric Energy Facility,48.3999997157616,48.4,242.0,0.001553,gas,1,55231.0,55231,CA,,gridsfm,
+757,7552,Grays Ferry Cogeneration Power Plant,-6.280308445430776e-07,0.0,135.0,0.001011,gas_turbine,1,54785.0,54785,GT,,gridsfm,
+758,6799,Seward Power Plant,175.49999865004384,175.5,585.0,0.001564,coal,1,3130.0,3130,ST,,gridsfm,
+759,7413,Northeastern Power,9.99999923486629,10.0,100.0,0.000267,,1,,,,,,
+760,7394,Gans Energy,-6.484125593059166e-07,0.0,43.8,0.000328,gas_turbine,1,55377.0,55377,GT,,gridsfm,
+761,6802,Piney Hydro Power Plant,9.999997488544825,0.0,10.0,8e-05,hydro,1,3124.0,3124,HY,,gridsfm,
+763,7530,Covanta Delaware Valley,27.000001525666967,27.0,90.0,0.000385,waste,1,10746.0,10746,ST,,gridsfm,
+765,7415,Hamilton Patriot Generation Plant,86.99999983877491,87.0,435.0,0.002792,gas,1,58426.0,58426,CS,,gridsfm,
+767,7743,Southwark Generating Station,1.859999048288478,1.86,18.6,9.9e-05,oil,1,3170.0,3170,GT,,gridsfm,
+768,7191,Colver Power Project,35.399999399744296,35.4,118.0,0.000316,coal,1,10143.0,10143,ST,,gridsfm,
+769,7628,Hamilton Liberty Power Plant,86.99999981062375,87.0,435.0,0.002792,gas,1,58420.0,58420,CS,,gridsfm,
+770,7431,Foster Wheeler Mt Carmel Cogen,14.189999383321686,14.19,47.3,0.000126,coal,1,10343.0,10343,ST,,gridsfm,
+771,7567,Birdsboro Power,104.99999983957652,105.0,525.0,0.003369,gas,1,61035.0,61035,CS,,gridsfm,
+772,7441,Hickory Run Energy Station,88.73999983967511,88.74,443.7000000000001,0.002848,gas,1,61028.0,61028,CA,,gridsfm,
+773,7446,York County Resource Recovery,10.950001522810854,10.95,36.5,0.000156,waste,1,50215.0,50215,ST,,gridsfm,
+774,5724,Richmond Power Station,6.579999050659797,6.58,65.8,0.000352,oil,1,3168.0,3168,GT,,gridsfm,
+775,7612,Dickinson Solar,1.560000260538302,0.0,1.56,0.0,solar,1,62946.0,62946,PV,0.52,gridsfm,
+777,7093,CPV Fairview Energy Center,90.5999998743645,90.6,453.0,0.002907,gas,1,60589.0,60589,CA,,gridsfm,
+778,7582,Hazleton Generation,34.29999969431768,34.3,171.5,0.001101,gas,1,,10870,GT,,eia860_plant_id,EIA plant 10870: GT 172 MW
+779,7584,Hazle Spindle,2.358614921522281e-06,0.0,20.0,0.00016,battery,1,57716.0,57716,FW,,gridsfm,
+781,7246,Paxton Creek Cogeneration,2.519999592676816,2.52,12.6,8.1e-05,gas,1,,50373,IC,,eia860_plant_id,EIA plant 50373: IC 13 MW
+782,7515,Covanta Plymouth Renewable Energy,9.630001524702642,9.63,32.1,0.000137,waste,1,54625.0,54625,ST,,gridsfm,
+783,7702,Delaware Generating Station,2.119999048522357,2.12,21.2,0.000113,oil,1,3160.0,3160,GT,,gridsfm,
+784,6682,New Castle Power Plant,27.19999967612826,27.200000000000003,136.0,0.000873,gas,1,3138.0,3138,ST,,gridsfm,
+785,6953,Aqua Ingrams Mill,0.5200002610175405,0.0,0.52,0.0,solar,1,57280.0,57280,PV,0.52,gridsfm,
+786,6210,Bruce Mansfield Power Station,822.2999922479385,822.3,2741.0,0.00733,coal,1,,6094,ST,,eia860_2018_plant_id,"EIA plant 6094 (EIA-860 2018): ST 2,741 MW"
+787,7328,Panther Creek Energy Facility,28.19999939631976,28.2,94.0,0.000251,coal,1,50776.0,50776,ST,,gridsfm,
+788,7580,TalenEnergy Martins Creek LLC Jenkins,2.799999049030377,2.8,28.000000000000004,0.00015,oil,1,,3146,GT,,eia860_plant_id,EIA plant 3146: GT 32 MW [retired units]
+789,7206,Lackawanna Energy Center,99.89999993385786,99.9,499.5,0.003206,gas,1,60357.0,60357,CS,,gridsfm,
+790,7308,Ebensburg Generating Plant,17.279999386410267,17.28,57.60000000000001,0.000154,coal,1,10603.0,10603,ST,,gridsfm,
+791,7468,Tenaska Westmoreland Generating Station,78.79999988479523,78.8,394.0,0.002529,gas,1,60464.0,60464,CA,,gridsfm,
+792,7469,Moxie Freedom Generation Plant,110.4999997735209,110.5,552.5,0.003546,gas,1,59906.0,59906,CS,,gridsfm,
+793,7064,Lancaster County Resource Recovery,10.710001522286928,10.71,35.7,0.000153,waste,1,50859.0,50859,ST,,gridsfm,
+794,6875,Keystone Solar,2.6000002613208384,0.0,2.6,0.0,solar,1,58091.0,58091,PV,0.52,gridsfm,
+795,7169,Falls,2.119999048522267,2.12,21.2,0.000113,oil,1,3162.0,3162,GT,,gridsfm,
+796,7482,Chambersburg Power Plant,-6.479078870814559e-07,0.0,43.8,0.000328,gas_turbine,1,55654.0,55654,GT,,gridsfm,
+798,7244,Ironwood LLC,-2.804467095783717e-07,0.0,259.2,0.001941,gas_turbine,1,55337.0,55337,CT,,gridsfm,
+799,7239,Ontelaunee Energy Center,-2.676851058820026e-07,0.0,250.0,0.001872,gas_turbine,1,55193.0,55193,CT,,gridsfm,
+801,5626,Croydon CT Generating Station,6.829999050734664,6.83,68.3,0.000365,oil,1,8012.0,8012,GT,,gridsfm,
+802,7536,,52.000000260881386,0.0,52.0,0.0,solar,1,,,PV,0.52,fuel_implied,fuel 'solar' implies PV
+803,7334,Marcus Hook Energy Center,54.29999972347496,54.29999999999999,271.5,0.001742,gas,1,55801.0,55801,CA,,gridsfm,
+804,7214,,52.00000025962935,0.0,52.0,0.0,solar,1,,,PV,0.52,fuel_implied,fuel 'solar' implies PV
+805,7358,Chester Generating Station,1.8599990482884108,1.86,18.6,9.9e-05,oil,1,3157.0,3157,GT,,gridsfm,
+806,7536,,52.000000260881386,0.0,52.0,0.0,solar,1,,,PV,0.52,fuel_implied,fuel 'solar' implies PV
+807,7705,Green Mountain Storage,2.30582410580734e-06,0.0,10.4,8.3e-05,battery,1,55370.0,55370,BA,,gridsfm,
+808,7080,Shell Chemical Appalachia Power Plant,16.45999944362992,16.46,82.3,0.000528,gas,1,58933.0,58933,CA,,gridsfm,
+809,7502,Hill Top Energy Center,132.9399995112047,132.94,664.7,0.004266,gas,1,62565.0,62565,CS,,gridsfm,
+810,6782,Procter & Gamble Mehoopany Mill Power Plant,-6.420454140431608e-07,0.0,64.0,0.000479,gas_turbine,1,50463.0,50463,GT,,gridsfm,
+811,6777,Roundtop Power Plant,-9.616395994707144e-07,0.0,4.4,2.4e-05,diesel,1,58715.0,58715,IC,,gridsfm,
+812,7610,TalenEnergy Martins Creek LLC Williamsport,3.199999049276668,3.2,32.0,0.000171,oil,1,,3155,GT,,eia860_plant_id,EIA plant 3155: GT 32 MW [retired units]
+813,7157,Beaver Dam Power Plant,-9.616403208674826e-07,0.0,4.4,2.4e-05,diesel,1,58811.0,58811,IC,,gridsfm,
+814,7006,Hamilton Power Plant,1.9599990483831844,1.96,19.6,0.000105,oil,1,3109.0,3109,GT,,gridsfm,
+815,7505,Orrtanna Power Plant,2.6999990489656374,2.7,27.0,0.000144,oil,1,3112.0,3112,GT,,gridsfm,
+816,7207,Shawnee Power Plant,1.999999048418208,2.0,20.0,0.000107,oil,1,3114.0,3114,GT,,gridsfm,
+817,7435,TalenEnergy Martins Creek LLC Fishbach,3.699999049548238,3.7000000000000006,37.0,0.000198,oil,1,,3142,GT,,eia860_plant_id,EIA plant 3142: GT 37 MW [retired units]
+818,7245,TalenEnergy Martins Creek LLC Harrisburg,4.799999050043887,4.8,48.0,0.000257,oil,1,,3143,GT,,eia860_plant_id,EIA plant 3143: GT 64 MW [retired units]
+819,6973,TalenEnergy Martins Creek LLC Harwood,3.199999049277194,3.2,32.0,0.000171,oil,1,,3144,GT,,eia860_plant_id,EIA plant 3144: GT 32 MW [retired units]
+821,7350,TalenEnergy Martins Creek LLC West Shore,3.699999049548761,3.7000000000000006,37.0,0.000198,oil,1,,3154,GT,,eia860_plant_id,EIA plant 3154: GT 37 MW [retired units]
+822,7550,Schuylkill Generating Station,2.119999048522489,2.12,21.2,0.000113,oil,1,3169.0,3169,GT,,gridsfm,
+824,7597,Panda Hummel Station,91.99999980775168,92.0,460.0,0.002952,gas,1,60368.0,60368,CA,,gridsfm,
+825,7675,Chester Operations,-6.634261974554677e-07,0.0,17.3,0.00013,gas_turbine,1,50410.0,50410,CT,,gridsfm,
+826,7674,Moser Generating Station,2.1199990485222324,2.12,21.2,0.000113,oil,1,3163.0,3163,GT,,gridsfm,
+827,7447,Johnsonburg Mill Power Plant,10.799999357065747,10.8,54.0,0.000231,biomass,1,54638.0,54638,ST,,gridsfm,
+829,7001,Solar II,1.1440002606696176,0.0,1.144,0.0,solar,1,60848.0,60848,PV,0.52,gridsfm,
+830,7018,,52.00000026093774,0.0,52.0,0.0,solar,1,,,PV,0.52,fuel_implied,fuel 'solar' implies PV
+832,7623,,52.00000026132064,0.0,52.0,0.0,solar,1,,,PV,0.52,fuel_implied,fuel 'solar' implies PV
+833,7123,,52.000000252736,0.0,52.0,0.0,solar,1,,,PV,0.52,fuel_implied,fuel 'solar' implies PV
+834,7308,,52.00000025843863,0.0,52.0,0.0,solar,1,,,PV,0.52,fuel_implied,fuel 'solar' implies PV
+836,7486,Casselman Wind Plant,58.00000025788704,0.0,57.99999999999999,0.0,wind,1,,,WT,0.58,eia860_name_match,"EIA plant 56369 (name 'casselman', 3.1 km): WT 34 MW"
+837,7394,Gans Solar,-6.484125593059166e-07,0.0,43.8,0.000328,gas_turbine,1,55377.0,65902,GT,,gridsfm,
+838,7051,Dominion Fairless Energy,54.23999975527168,54.24,271.2,0.00174,gas,1,55298.0,55298,CA,,gridsfm,
+839,7001,Solar I,52.000000260669154,0.0,52.0,0.0,solar,1,,,PV,0.52,fuel_implied,fuel 'solar' implies PV
+840,7510,Spring Grove Power Plant,13.770000143589112,13.77,45.9,0.000123,coal,1,50397.0,50397,ST,,gridsfm,
+841,7460,Holtwood Dam,65.99999764167346,0.0,66.0,0.000529,hydro,1,3145.0,3145,HY,,gridsfm,
+842,7033,Brunot Island Generating Station,28.799999678414963,28.800000000000004,144.0,0.000924,gas,1,3096.0,3096,CA,,gridsfm,
+843,6768,Sunbury Generation,5.269999050223566,5.27,52.7,0.000282,oil,1,,3152,GT,,eia860_plant_id,EIA plant 3152: GT 47 MW; IC 6 MW [mixed]
+844,6831,Shawville Generating Station,37.59999936622231,37.6,188.0,0.001207,gas,1,3131.0,3131,ST,,gridsfm,
+845,7007,Merck - Upper Gwynedd Solar Array,0.7800002608361647,0.0,0.78,0.0,solar,1,61198.0,61198,PV,0.52,gridsfm,
+846,6808,Gaucho Solar,10.400000250817984,0.0,10.4,0.0,solar,1,65214.0,65214,PV,0.52,gridsfm,
+848,8249,Raccoon Mountain Pumped-Storage Plant,1047.367739902647,0.0,1713.6,0.013747,hydro,1,,6151,PS,,eia860_plant_id,"EIA plant 6151: PS 1,714 MW"
+849,8059,Southaven Combined-Cycle Plant,180.7799987605921,180.78,903.9,0.005801,gas,1,,55269,CC,,eia860_plant_id,EIA plant 55269: CT 538 MW; CA 366 MW
+850,7955,Brownsville Combustion Turbine Plant,93.5999995490414,93.6,468.0,0.003003,gas,1,,55081,GT,,eia860_plant_id,EIA plant 55081: GT 460 MW
+851,8338,Bull Run Steam Plant,284.9999975391389,285.0,950.0,0.00254,coal,1,,3396,ST,,eia860_plant_id,EIA plant 3396: ST 950 MW [retired units]
+852,7907,John Sevier Combined Cycle Plant,199.37999866257405,199.38,996.9,0.006398,gas,1,,3405,CC,,eia860_plant_id,EIA plant 3405: CT 574 MW; CA 423 MW
+853,7952,Calhoun Cogeneration Plant,12.63999931901514,12.64,63.2,0.00027,biomass,1,,50956,ST,,eia860_2023_plant_id,EIA plant 50956 (EIA-860 2023): ST 63 MW
+854,8135,Johnsonville Combustion Turbine Plant,274.3999978391026,274.4,1372.0,0.008805,gas,1,,3406,GT,,eia860_plant_id,"EIA plant 3406: GT 1,676 MW"
+855,7951,Watts Bar Dam Powerhouse,91.03226212709532,0.0,174.6,0.001401,hydro,1,,3420,HY,,eia860_plant_id,EIA plant 3420: HY 175 MW
+856,2755,Dale Hollow Dam,1.1322343511472408e-05,0.0,54.0,0.000433,hydro,1,,3424,HY,,eia860_plant_id,EIA plant 3424: HY 54 MW
+857,8007,Cordell Hull Dam,13.332967026829673,0.0,99.9,0.000801,hydro,1,,3423,HY,,eia860_plant_id,EIA plant 3423: HY 100 MW
+859,8212,Old Hickory Power Plant,5.228016039674147,0.0,103.7,0.000832,hydro,1,,3426,HY,,eia860_plant_id,EIA plant 3426: HY 104 MW
+860,7765,Cumberland Fossil Plant,779.9999925880827,780.0,2600.0,0.006952,coal,1,,3399,ST,,eia860_plant_id,"EIA plant 3399: ST 2,600 MW"
+861,7899,Cherokee Dam Powerhouse,134.99996291805218,0.0,135.0,0.001083,hydro,1,,3397,HY,,eia860_plant_id,EIA plant 3397: HY 135 MW
+862,8080,Gleason Generating Facility,113.5599994185831,113.56,567.8,0.003644,gas,1,,55251,GT,,eia860_plant_id,EIA plant 55251: GT 568 MW
+863,4840,Douglas Dam Powerhouse,150.79995184441762,0.0,150.8,0.00121,hydro,1,,3400,HY,,eia860_plant_id,EIA plant 3400: HY 151 MW
+864,8382,Watauga Powerhouse,57.59999309449923,0.0,57.60000000000001,0.000462,hydro,1,,3418,HY,,eia860_plant_id,EIA plant 3418: HY 58 MW
+865,7800,Great Falls Hydro Plant,10.673578457858357,0.0,33.7,0.00027,hydro,1,,3404,HY,,eia860_plant_id,EIA plant 3404: HY 34 MW
+866,8241,Millington Solar Farm,27.559999858671635,0.0,27.56,0.0,solar,1,,60560,PV,0.52,eia860_plant_id,EIA plant 60560: PV 53 MW
+867,8053,,52.0000000221832,0.0,52.0,0.0,solar,1,,,PV,0.52,fuel_implied,fuel 'solar' implies PV
+868,8355,New Market Solar Farm,1.0400000923875328,0.0,1.04,0.0,solar,1,,,PV,0.52,fuel_implied,fuel 'solar' implies PV
+869,7894,Boone Dam,105.89999272027772,0.0,105.90000000000002,0.00085,hydro,1,,3395,HY,,eia860_plant_id,EIA plant 3395: HY 106 MW
+870,9462,Tennessee Eastman Operations Power Plant,38.85999946412647,38.86,194.3,0.001247,gas;coal,1,,50481,ST,,eia860_plant_id,EIA plant 50481: ST 194 MW
+871,8102,J P Priest Power Plant,2.9387880332023766,0.0,28.000000000000004,0.000225,hydro,1,,3428,HY,,eia860_plant_id,EIA plant 3428: HY 28 MW
+872,7782,Norris Dam Powerhouse,95.61643554057956,0.0,131.4,0.001054,hydro,1,,3411,HY,,eia860_plant_id,EIA plant 3411: HY 131 MW
+873,7944,Fort Loudon Hydro,109.51162915242544,0.0,153.3,0.00123,hydro,1,,3402,HY,,eia860_plant_id,EIA plant 3402: HY 153 MW
+874,8343,Pellissippi State Solar Farm,52.00000000571245,0.0,52.0,0.0,solar,1,,,PV,0.52,fuel_implied,fuel 'solar' implies PV
+875,8039,Apalachia Powerhouse,59.35086649607156,0.0,93.6,0.000751,hydro,1,,3394,HY,,eia860_plant_id,EIA plant 3394: HY 94 MW
+876,7817,Calderwood,123.73287078978036,0.0,156.6,0.001256,hydro,1,,54900,HY,,eia860_plant_id,EIA plant 54900: HY 157 MW
+878,7963,Chickamauga Power Plant,93.65814695129664,0.0,159.6,0.00128,hydro,1,,3398,HY,,eia860_plant_id,EIA plant 3398: HY 160 MW
+879,7851,Center Hill Hydroelectric Station,44.341245100286905,0.0,140.0,0.001123,hydro,1,,6417,HY,,eia860_plant_id,EIA plant 6417: HY 156 MW
+881,7939,Melton Hill Power Plant,49.70003870342826,0.0,72.0,0.000578,hydro,1,,3408,HY,,eia860_plant_id,EIA plant 3408: HY 72 MW
+882,8038,Ocoee Dam #1,12.05202161212942,0.0,19.0,0.000152,hydro,1,,3412,HY,,eia860_plant_id,EIA plant 3412: HY 19 MW
+883,5530,Chilhowee Power Plant,39.34798726843178,0.0,49.8,0.0004,hydro,1,,54901,HY,,eia860_plant_id,EIA plant 54901: HY 50 MW
+884,8376,Domtar Kingsport Mill Power Plant,9.999999333241655,10.0,50.0,0.000214,biomass,1,,10252,ST,,eia860_plant_id,EIA plant 10252: ST 19 MW [retired units]
+885,8030,SR Jonesborough,2.288000107262142,0.0,2.2880000000000003,0.0,solar,1,,62173,PV,0.52,eia860_plant_id,EIA plant 62173: PV 4 MW
+886,7828,South Holston Power Plant,38.49999311944748,0.0,38.5,0.000309,hydro,1,,3416,HY,,eia860_plant_id,EIA plant 3416: HY 38 MW
+888,8383,Wilbur Power Plant,10.599993094509893,0.0,10.6,8.5e-05,hydro,1,,3421,HY,,eia860_plant_id,EIA plant 3421: HY 11 MW
+889,8272,Packaging Corp of America Power Plant,14.499999309198888,14.499999999999998,72.5,0.00031,biomass,1,,50296,ST,,eia860_plant_id,EIA plant 50296: ST 72 MW
+890,8144,,51.99999994285799,0.0,52.0,0.0,solar,1,,,PV,0.52,fuel_implied,fuel 'solar' implies PV
+891,8371,SR Greenville II,2.4960001089137043,0.0,2.496,0.0,solar,1,,65639,PV,0.52,eia860_plant_id,EIA plant 65639: PV 5 MW
+892,7751,Cheatham Hydroelectric Station,0.2108353434504468,0.0,36.0,0.000289,hydro,1,,6418,HY,,eia860_plant_id,EIA plant 6418: HY 36 MW
+893,7806,Watts Bar Nuclear Power Plant,1269.899991177719,1269.9,2539.8,0.001358,nuclear,1,,7722,ST,,eia860_plant_id,"EIA plant 7722: ST 2,540 MW"
+894,7910,Sequoyah Nuclear Generating Station,1220.4999914705202,1220.5,2441.0,0.001305,nuclear,1,,6152,ST,,eia860_plant_id,"EIA plant 6152: ST 2,441 MW"
+895,8249,Raccoon Mountain Pumped Storage,1047.3677399026467,0.0,1713.6,0.013747,hydro,1,,6151,PS,,eia860_plant_id,"EIA plant 6151: PS 1,714 MW"
+896,8185,,51.999999885618365,0.0,52.0,0.0,solar,1,,,PV,0.52,fuel_implied,fuel 'solar' implies PV
+897,8356,,52.0000000607518,0.0,52.0,0.0,solar,1,,,PV,0.52,fuel_implied,fuel 'solar' implies PV
+898,8356,,52.0000000607518,0.0,52.0,0.0,solar,1,,,PV,0.52,fuel_implied,fuel 'solar' implies PV
+899,7840,,51.99999992935156,0.0,52.0,0.0,solar,1,,,PV,0.52,fuel_implied,fuel 'solar' implies PV
+900,7840,,51.99999992935156,0.0,52.0,0.0,solar,1,,,PV,0.52,fuel_implied,fuel 'solar' implies PV
+901,7840,,51.99999992935156,0.0,52.0,0.0,solar,1,,,PV,0.52,fuel_implied,fuel 'solar' implies PV
+904,8212,Old Hickory Power Station,9.999999211813824,10.0,100.0,0.000267,,1,,,HY,,eia860_name_match,"EIA plant 3426 (name 'hickory, old', 0.1 km): HY 104 MW"
+905,7864,,51.99999985514814,0.0,52.0,0.0,solar,1,,,PV,0.52,fuel_implied,fuel 'solar' implies PV
+906,7917,SR Lexington,3.379999862733317,0.0,3.38,0.0,solar,1,,68107,PV,0.52,eia860_plant_id,EIA plant 68107: PV 6 MW
+907,7841,Lagoon Creek Plant,293.199997651332,293.2,1466.0,0.009408,gas,1,,7845,GT,,eia860_plant_id,"EIA plant 7845: GT 1,021 MW; CT 347 MW; CA 258 MW [mixed]"
+908,8400,Pickwick Landing Dam Powerhouse,0.0003764008854799,0.0,240.0,0.001925,hydro,1,,3415,HY,,eia860_plant_id,EIA plant 3415: HY 240 MW
+909,7916,Fort Patrick Henry Powerhouse,59.399992589519954,0.0,59.4,0.000477,hydro,1,,3401,HY,,eia860_plant_id,EIA plant 3401: HY 59 MW
+910,7784,Kingston Steam Plant,509.9999952971768,510.0,1700.0,0.004546,coal,1,,3407,ST,,eia860_plant_id,"EIA plant 3407: ST 1,700 MW"
+911,7886,Phipps Bend Solar Farm,52.00000010809068,0.0,52.0,0.0,solar,1,,,PV,0.52,fuel_implied,fuel 'solar' implies PV
+912,8305,Gallatin Power Plant,575.5199946284661,575.52,1918.4,0.00513,coal;gas,1,,3403,ST,,eia860_plant_id,"EIA plant 3403: ST 1,255 MW; GT 663 MW [mixed]"
+913,8252,Allen Power Plant,358.3399970064776,358.34,1791.7000000000005,0.011499,gas,1,,3393,CC,,eia860_plant_id,EIA plant 3393: CT 694 MW; CA 477 MW
+914,7956,Nickajack Dam,63.50461079569888,0.0,103.90000000000002,0.000833,hydro,1,,3409,HY,,eia860_plant_id,EIA plant 3409: HY 104 MW
+915,8073,IKEA Memphis 508,0.5719998590290878,0.0,0.5720000000000001,0.0,solar,1,,61211,PV,0.52,eia860_plant_id,EIA plant 61211: PV 1 MW
+916,7901,"SR Washington I, LLC",4.680000133885565,0.0,4.68,0.0,solar,1,,64843,PV,0.52,eia860_plant_id,EIA plant 64843: PV 9 MW
+917,8092,,51.99999988993069,0.0,52.0,0.0,solar,1,,,PV,0.52,fuel_implied,fuel 'solar' implies PV
+918,8081,,51.99999986075454,0.0,52.0,0.0,solar,1,,,PV,0.52,fuel_implied,fuel 'solar' implies PV
+919,8758,Virginia Tech Incinerator,30.000001760710305,30.0,100.0,0.000428,waste,1,,,,,,
+921,8457,Tenaska Virginia Generating Station,78.07999974367897,78.08,390.4,0.002505,gas,1,55439.0,55439,CA,,gridsfm,
+922,8503,Ladysmith Power Station,-5.831457117574511e-07,0.0,178.5,0.001336,gas_turbine,1,7839.0,7839,GT,,gridsfm,
+923,8720,Marsh Run Power Station,-6.195291522551022e-07,0.0,198.9,0.001489,gas_turbine,1,7836.0,7836,GT,,gridsfm,
+924,8841,Remington Power Station,-6.217454407216354e-07,0.0,178.5,0.001336,gas_turbine,1,7838.0,7838,GT,,gridsfm,
+925,8452,Louisa Generation Facility,-6.17376347874186e-07,0.0,198.9,0.001489,gas_turbine,1,7837.0,7837,GT,,gridsfm,
+926,8717,Bath County Pumped Storage Station,477.0000016341842,0.0,477.0,0.003827,hydro,1,6167.0,6167,PS,,gridsfm,
+927,8628,Low Moor Power Plant,2.069999048539859,2.07,20.7,0.000111,oil,1,3799.0,3799,GT,,gridsfm,
+928,8764,Bear Garden Power Station,52.39999977284134,52.400000000000006,262.0,0.001681,gas,1,56807.0,56807,CA,,gridsfm,
+929,8705,Gordonsville Energy,-6.313351006981568e-07,0.0,97.2,0.000728,gas_turbine,1,54844.0,54844,CT,,gridsfm,
+930,8419,Northern Neck Power Plant,2.069999048536282,2.07,20.7,0.000111,oil,1,3800.0,3800,GT,,gridsfm,
+931,8760,Virginia Tech Power Plant,1.2600002093926166,1.26,6.3,4e-05,gas,1,56785.0,56785,ST,,gridsfm,
+932,8892,Wolf Hills Energy Gas Power Plant,-6.669604020190304e-07,0.0,56.99999999999999,0.000427,gas_turbine,1,55285.0,55285,GT,,gridsfm,
+933,4761,Banister Power Station,1.599997906919968,0.0,1.6,1.3e-05,hydro,1,,50178,HY,,eia860_plant_id,EIA plant 50178: HY 2 MW
+934,4826,John H Kerr Dam,46.799997905725085,0.0,46.8,0.000375,hydro,1,3833.0,3833,HY,,gridsfm,
+936,8846,Church Street Plant,0.1599990453607688,0.16,1.6,9e-06,oil,1,7438.0,7438,IC,,gridsfm,
+937,8217,Clinch River Power Plant,47.49999929966651,47.5,237.5,0.001524,gas,1,3775.0,3775,ST,,gridsfm,
+938,9053,Schoolfield Hydroelectric Plant,1.499997933202295,0.0,1.5,1.2e-05,hydro,1,54655.0,54655,HY,,gridsfm,
+939,8742,Cogentrix of Richmond,11.479999433231194,11.48,57.4,0.000368,gas,1,54081.0,54081,ST,,gridsfm,
+940,8801,Clover Power Station,127.19999914010752,127.2,424.0,0.001134,coal,1,7213.0,7213,ST,,gridsfm,
+941,8799,Salem Water Plant Peaking Generator,0.1999990453778979,0.2,2.0,1.1e-05,oil,1,,56288,IC,,eia860_plant_id,EIA plant 56288: IC 2 MW
+942,8789,Claytor Hydro Water Power Plant,18.69999797169854,0.0,18.7,0.00015,hydro,1,3774.0,3774,HY,,gridsfm,
+943,8910,Brunswick County Power Station,115.93999962235029,115.94,579.7,0.00372,gas,1,58260.0,58260,CA,,gridsfm,
+944,8672,Hopewell Cogeneration,-4.693281140632566e-07,0.0,101.0,0.000756,gas_turbine,1,10633.0,10633,CT,,gridsfm,
+945,8432,Virginia City Hybrid Energy Center,200.3999983790927,200.4,668.0,0.001786,coal,1,56808.0,56808,ST,,gridsfm,
+948,8512,Clarke Solar Power Facility,5.200000264926354,0.0,5.2,0.0,solar,1,61374.0,61374,PV,0.52,gridsfm,
+949,8946,Greensville County Power Station,132.77999957217602,132.78,663.9,0.004261,gas,1,59913.0,59913,CA,,gridsfm,
+952,8692,Hopewell Power Station,14.219999365402542,14.22,71.1,0.000304,biomass,1,10771.0,10771,ST,,gridsfm,
+954,9064,Kentuck Solar Project,3.1200002763731494,0.0,3.12,0.0,solar,1,61849.0,61849,PV,0.52,gridsfm,
+955,8673,Philip Morris Solar,1.04000027370874,0.0,1.04,0.0,solar,1,59911.0,59911,PV,0.52,gridsfm,
+956,8881,Merck Solar,1.0920002702609364,0.0,1.092,0.0,solar,1,59905.0,59905,PV,0.52,gridsfm,
+962,9000,Buchanan Generating Facility,-6.51041649255674e-07,0.0,44.0,0.000329,gas_turbine,1,55738.0,55738,GT,,gridsfm,
+963,8879,Cushaw Hydroelectric Powerhouse,1.4999979104821703,0.0,1.5,1.2e-05,hydro,1,3798.0,3798,HY,,gridsfm,
+964,9051,Philpott Lake Power Plant,13.999997953236525,0.0,14.000000000000002,0.000112,hydro,1,,3834,HY,,eia860_plant_id,EIA plant 3834: HY 14 MW
+965,8691,Hopewell Mill,9.519999414226064,9.52,47.6,0.000204,biomass,1,50813.0,50813,ST,,gridsfm,
+966,9132,International Paper Franklin Mill Power Plant,7.22000019332677,7.22,36.1,0.000154,biomass,1,52152.0,52152,ST,,gridsfm,
+967,8663,Elizabeth River Power Station,77.75999974724961,77.76,388.8,0.002495,gas,1,,52087,GT,,eia860_plant_id,EIA plant 52087: GT 389 MW
+970,9134,Portsmouth Waste Incinerator,6.000001692582269,6.0,20.0,8.6e-05,waste,1,54998.0,54998,ST,,gridsfm,
+973,9067,Pinnacles Hydroelectric Plant,3.6999979320261054,0.0,3.7000000000000006,3e-05,hydro,1,3825.0,3825,HY,,gridsfm,
+975,8627,Covington Facility Cogen,16.479999392840853,16.48,82.4,0.000353,biomass,1,50900.0,50900,ST,,gridsfm,
+976,9098,Pleasant Valley Peaking Plant,1.6499990481199656,1.65,16.5,8.8e-05,oil,1,56005.0,56005,GT,,gridsfm,
+977,9099,Mount Clinton Peaking Plant,1.399999047830716,1.4,14.000000000000002,7.5e-05,oil,1,56004.0,56004,GT,,gridsfm,
+978,8583,Surry Nuclear Power Plant,847.4999034843975,423.75,847.5,0.000453,nuclear,1,3806.0,3806,ST,,gridsfm,
+979,8579,Possum Point Peaking Power,-2.806619119856128e-07,0.0,174.0,0.001303,gas_turbine,1,3804.0,,CT,,gridsfm,
+983,8925,Danville BESS 1,2.73070290889918e-06,0.0,10.5,8.4e-05,battery,1,65499.0,65499,BA,,gridsfm,
+984,8514,,52.00000026485603,0.0,52.0,0.0,solar,1,,,PV,0.52,fuel_implied,fuel 'solar' implies PV
+985,8514,,52.00000026485603,0.0,52.0,0.0,solar,1,,,PV,0.52,fuel_implied,fuel 'solar' implies PV
+986,8514,,52.00000026485603,0.0,52.0,0.0,solar,1,,,PV,0.52,fuel_implied,fuel 'solar' implies PV
+987,9099,,52.00000027139949,0.0,52.0,0.0,solar,1,,,PV,0.52,fuel_implied,fuel 'solar' implies PV
+988,9149,,52.00000027628535,0.0,52.0,0.0,solar,1,,,PV,0.52,fuel_implied,fuel 'solar' implies PV
+989,8509,Dry Bridge Battery Storage,2.662947191793673e-06,0.0,20.0,0.00016,battery,1,65044.0,65044,BA,,gridsfm,
+990,8867,Remington Solar Power Facility,10.400000264856066,0.0,10.4,0.0,solar,1,59685.0,59685,PV,0.52,gridsfm,
+991,4741,Southampton Solar,52.00000027442563,0.0,52.0,0.0,solar,1,61422.0,61422,PV,0.52,gridsfm,
+992,8710,Doswell Energy Center,-4.787281874307417e-07,0.0,187.0,0.0014,gas_turbine,1,52019.0,52019,GT,,gridsfm,
+993,8800,Smith Mountain Dam,150.0999984290206,0.0,150.1,0.001204,hydro,1,3780.0,3780,HY,,gridsfm,
+994,8791,Whitehorn Solar,26.000000275532287,0.0,26.0,0.0,solar,1,62959.0,62959,PV,0.52,gridsfm,
+995,8763,Gravel Neck Power Plant,-6.320540251025999e-07,0.0,91.9,0.000688,gas_turbine,1,7032.0,7032,GT,,gridsfm,
+996,9126,Meherrin Solar,30.992000274491083,0.0,30.992000000000004,0.0,solar,1,62758.0,62758,PV,0.52,gridsfm,
+997,8703,Bedford Solar Center,36.40000027410648,0.0,36.4,0.0,solar,1,65323.0,65323,PV,0.52,gridsfm,
+998,9122,Bluestone Solar,25.94800027477191,0.0,25.948,0.0,solar,1,62950.0,62950,PV,0.52,gridsfm,
+999,8823,Depot Solar Center,7.800000276270586,0.0,7.800000000000002,0.0,solar,1,61691.0,61691,PV,0.52,gridsfm,
+1001,8550,North Anna Nuclear Generating Station,979.6999120491256,489.85,979.7,0.000524,nuclear,1,6168.0,6168,ST,,gridsfm,
+1002,9214,Fort Martin Power Station,172.79999872608573,172.8,576.0,0.00154,coal,1,3943.0,3943,ST,,gridsfm,
+1003,9229,Harrison Power Station,205.19999839920163,205.2,684.0,0.001829,coal,1,3944.0,3944,ST,,gridsfm,
+1004,7209,Longview Plant,242.2499981396437,242.25,807.4999999999999,0.002159,coal,1,56671.0,56671,ST,,gridsfm,
+1005,9261,Mitchell Power Plant,244.8899979784702,244.89,816.3000000000001,0.002183,coal,1,3948.0,3948,ST,,gridsfm,
+1007,9232,Mountaineer Plant,389.99999659370326,390.0,1300.0,0.003476,coal,1,6264.0,6264,ST,,gridsfm,
+1008,6016,Axiall Natrium Plant,16.400001350448782,16.4,82.0,0.000526,gas,1,50491.0,50491,ST,,gridsfm,
+1009,9230,Pleasants Power Station,205.1999981920713,205.2,684.0,0.001829,coal,1,6004.0,6004,ST,,gridsfm,
+1010,3045,Big Sandy Peaker Plant,-6.272424689930801e-07,0.0,58.9,0.000441,gas_turbine,1,55284.0,55284,GT,,gridsfm,
+1011,9274,John Amos Power Plant,389.9999965676622,390.0,1300.0,0.003476,coal,1,3935.0,3935,ST,,gridsfm,
+1012,9243,Pleasants Energy,-5.873418985130027e-07,0.0,191.4,0.001433,gas_turbine,1,55349.0,55349,GT,,gridsfm,
+1013,6822,Lake Lynn Hydro Station,12.799997624557506,0.0,12.8,0.000103,hydro,1,6636.0,6636,HY,,gridsfm,
+1014,3343,Millville Hydro Station,0.9999976924972273,0.0,1.0,8e-06,hydro,1,6546.0,6546,HY,,gridsfm,
+1015,3360,Mount Storm Power Station,171.0599987317903,171.06,570.2,0.001525,coal,1,3954.0,3954,ST,,gridsfm,
+1016,9313,Ceredo Generating Station,-6.444821897971834e-07,0.0,86.5,0.000648,gas_turbine,1,55276.0,55276,GT,,gridsfm,
+1017,6418,Belleville Dam Power Plant,20.99999831420081,0.0,21.0,0.000168,hydro,1,7594.0,7594,HY,,gridsfm,
+1018,9270,Mountaineer Wind Energy Center,38.28000026491829,0.0,38.28,0.0,wind,1,55986.0,55986,WT,0.58,gridsfm,
+1019,9289,Pinnacle Wind Farm,31.14600026211525,0.0,31.146,0.0,wind,1,57595.0,57595,WT,0.58,gridsfm,
+1020,9291,Beech Ridge Energy,58.29000028442343,0.0,58.29,0.0,wind,1,57151.0,57151,WT,0.58,gridsfm,
