@@ -25,8 +25,8 @@ TIE_TOL    = 1e-9 # relative slack for "equal s_j/W_j" as some projects may tie
 SIDE    = "internal" # only branches internal to PJM
 LOAD_SCALE = 2.0 # PJM-internal load x2, a summer peak by PJM's load/capacity ratio
 INTERCHANGE = 1427.0 # PJM net export, MW: 2026 summer peak case RTO net interchange.
-KV_MON  = 0 # lines above this KV are monitored for upgrade requirements
-KV_CONT = 0 # lines above this KV are considered in N-1 contingency cases
+KV_MON  = 100 # lines above this KV are monitored for upgrade requirements (PJM manual 14B)
+KV_CONT = 100 # lines above this KV are considered in N-1 contingency cases (PJM manual 14B)
 
 
 # %% Cell 3: resource class + EEFORd
@@ -187,8 +187,6 @@ for r in range(len(raw_load)):
     dn0[bidx[int(lb[r])]] += lp[r]  # add the load to the bus demand array
 
 # willingness to pay bids
-# W_j = 10 * Bid (the bid is a 10% deposit): s_j <= W_j compares what project
-# would need to pay against advancing to next study phase (0.1*s_j)
 bid_j = {str(k).strip(): float(v) for k, v in
          zip(raw_bids["Project ID"], raw_bids["Bid"])}
 
@@ -233,8 +231,12 @@ jpos[jidx] = np.arange(nj)
 u_q = np.zeros(nunit, dtype=int)
 u_q[jidx] = np.arange(1, nj + 1) # assign queue positions to study projects, 1-based index
 u_e = np.array([0.0 if u_queued[u] else eeford[u_class[u]] for u in range(nunit)]) # eefords
+
+# SCALING OF WTP BIDS
+# W_j = 10 * Bid (the bid is a 10% deposit): s_j <= W_j compares what project
+# would need to pay against advancing to next study phase (0.1*s_j)
 u_w = np.concatenate([np.zeros(len(raw_gen)),                      # W_j $
-                      np.array([10.0 * bid_j.get(p, 0.0) for p in q_pid])])
+                      np.array([10.0 / 40 * bid_j.get(p, 0.0) for p in q_pid])])
 
 # load scaling to a summer peak with a target interchange.
 # PJM load is scaled by LOAD_SCALE to peak, external generators held at original pg_mw
