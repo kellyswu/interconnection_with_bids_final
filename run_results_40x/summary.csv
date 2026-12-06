@@ -7,10 +7,10 @@ admitted_MW_frac,0.6726673743947257
 phase1_exclusions,99
 phase2_readmissions,0
 upgraded_branches,12
-total_upgrade_cost,47612693.85954345
-total_payments,47612693.85954344
-budget_balance_resid,-7.450580596923828e-09
+total_upgrade_cost,1904507754.375167
+total_payments,1904507754.3751674
+budget_balance_resid,5.960464477539062e-07
 payers,110
-max_frac_of_W,0.9121239660651296
+max_frac_of_W,0.9121239660610774
 individual_rationality_ok,True
-wtp_exclusion_seconds,0.3212270736694336
+wtp_exclusion_seconds,0.3506631851196289

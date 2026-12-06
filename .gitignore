@@ -228,3 +228,33 @@ __marimo__/
 ._*
 .Spotlight-V100
 .Trashes
+
+# LaTeX build artifacts (patterns have no leading slash, so they apply in this
+# folder and every subfolder). .tex sources and .pdf output stay tracked.
+*.aux
+*.bbl
+*.blg
+*.bcf
+*.run.xml
+*.fdb_latexmk
+*.fls
+*.synctex.gz
+*.synctex(busy)
+*.log
+*.out
+*.toc
+*.lof
+*.lot
+*.nav
+*.snm
+*.vrb
+*.xdv
+*.idx
+*.ilg
+*.ind
+*.glo
+*.gls
+*.glg
+*.acn
+*.acr
+*.alg

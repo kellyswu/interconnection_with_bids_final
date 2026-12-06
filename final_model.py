@@ -28,6 +28,9 @@ INTERCHANGE = 1427.0 # PJM net export, MW: 2026 summer peak case RTO net interch
 KV_MON  = 100 # lines above this KV are monitored for upgrade requirements (PJM manual 14B)
 KV_CONT = 100 # lines above this KV are considered in N-1 contingency cases (PJM manual 14B)
 
+# proxy for transmission costs COST_MULT
+COST_MULT = 40.0
+
 
 # %% Cell 3: resource class + EEFORd
 # Average EEFORds for classes based on https://www.pjm.com/-/media/DotCom/committees-groups/committees/teac/2024/20240206/20240206-item-14---2024-rtep-assumption-update.ashx
@@ -89,6 +92,17 @@ def as_bool(col):
     if col.dtype == bool:
         return col.to_numpy()
     return col.astype(str).str.strip().str.upper().eq("TRUE").to_numpy()
+
+# for reporting dollars correctly in 40x cost scenario (AI help)
+def dollars(v):
+    """Every dollar figure reported, scaled into the COST_MULT x cost world.
+    The run itself divides W_j by COST_MULT and leaves c_v alone, so internal
+    shares and upgrade costs are in real dollars while W_j is deflated. One
+    multiply puts all of them on the same footing: costs and payments become
+    COST_MULT x, and W_j comes back to the bid it was built from. Printouts and
+    saved CSVs both go through this, so they agree. Ratios such as s_j/W_j are
+    scale-free and so are left as computed."""
+    return np.asarray(v, dtype=float) * COST_MULT
 
 
 # %% Cell 4: loading grid data
@@ -236,7 +250,7 @@ u_e = np.array([0.0 if u_queued[u] else eeford[u_class[u]] for u in range(nunit)
 # W_j = 10 * Bid (the bid is a 10% deposit): s_j <= W_j compares what project
 # would need to pay against advancing to next study phase (0.1*s_j)
 u_w = np.concatenate([np.zeros(len(raw_gen)),                      # W_j $
-                      np.array([10.0 / 40 * bid_j.get(p, 0.0) for p in q_pid])])
+                      np.array([10.0 * bid_j.get(p, 0.0) for p in q_pid])]) / COST_MULT
 
 # load scaling to a summer peak with a target interchange.
 # PJM load is scaled by LOAD_SCALE to peak, external generators held at original pg_mw
@@ -266,11 +280,13 @@ print(f"  k_ext holds external generation at its original {pg_ex.sum():.0f} MW a
       f"lets the external area draw PJM's {INTERCHANGE:.0f} MW net export")
 print("\nupgrade cost c_v from addl_data/upgrade_costs.csv "
       "(MISO MTEP26, $MM/mile), per MW added over each class's "
-      "median rate_a:")
+      "median rate_a:" + (f" c_v is shown at COST_MULT = {COST_MULT:g} times the "
+                          f"guide, the $MM/mile column as published."
+                          if COST_MULT != 1.0 else ""))
 for _v, _c in upg_per_mwkm[:-1]:
     print(f"  {_v:5.0f} kV  ${upg_mm_per_mile[_v]:.3f}MM/mile  "
           f"MW_ref {np.median(br_r[(br_kv == _v) & (br_r > 0)]):7.0f} MW  "
-          f"-> c_v ${_c:6.0f}/MW-km")
+          f"-> c_v ${dollars(_c):8.0f}/MW-km")
 print(f"  below {upg_per_mwkm[-2][0]:.0f} kV priced at that class "
       f"({int(((br_kv < upg_per_mwkm[-2][0]) & (br_len > 0)).sum())} branches)")
 
@@ -279,17 +295,20 @@ _cx = br_cmw[xfmr0]
 print(f"\ntransformer upgrade cost from addl_data/transformer_upgrade_costs.csv "
       f"(MISO MTEP26 Table 2.3-7, $/MVA read as $/MW), for the "
       f"{int(xfmr0.sum())} transformers with length_km = 0:")
-print(f"  by terminal kV pair: min ${_cx.min()/1e3:.1f}k  "
-      f"median ${np.median(_cx)/1e3:.1f}k  max ${_cx.max()/1e3:.1f}k per MW added "
+print(f"  by terminal kV pair: min ${dollars(_cx.min())/1e3:.1f}k  "
+      f"median ${dollars(np.median(_cx))/1e3:.1f}k  "
+      f"max ${dollars(_cx.max())/1e3:.1f}k per MW added "
       f"({int((br_xfmr & (br_len > 0)).sum())} transformers have a length and "
       f"stay on the per-km formula)")
-print(f"  c_v l, per branch  : min ${_cl.min()/1e3:.1f}k  "
-      f"median ${np.median(_cl)/1e3:.0f}k  max ${_cl.max()/1e6:.1f}M per MW added "
+print(f"  c_v l, per branch  : min ${dollars(_cl.min())/1e3:.1f}k  "
+      f"median ${dollars(np.median(_cl))/1e3:.0f}k  "
+      f"max ${dollars(_cl.max())/1e6:.1f}M per MW added "
       f"({len(_cl)} of {nline} branches costed; "
       f"{int((br_cmw == 0).sum())} still cost 0)")
 
 print("\nqueue by class:")
-_qc = (pd.DataFrame({"class": u_class[jidx], "P_j": u_pmax[jidx], "W_j": u_w[jidx]})
+_qc = (pd.DataFrame({"class": u_class[jidx], "P_j": u_pmax[jidx],
+                     "W_j": dollars(u_w[jidx])})
        .groupby("class", sort=False)
        .agg(n=("P_j", "size"), MW=("P_j", "sum"), W_M=("W_j", lambda w: w.sum() / 1e6))
        .sort_values("MW", ascending=False).reset_index())
@@ -579,8 +598,8 @@ bill_j = sum(st["cost"].values()) # total cost of all projects in study
 ratmax = "inf" if np.isinf(rat.max()) else f"{rat.max():.3f}" # label is "inf" or the number
 
 # PRINTOUTS
-print(f"\nat A = J: {len(st['over'])} branches overload, ${bill_j/1e6:.1f}M of "
-      f"upgrades, max_j s_j/W_j = {ratmax}")
+print(f"\nat A = J: {len(st['over'])} branches overload, "
+      f"${dollars(bill_j)/1e6:.1f}M of upgrades, max_j s_j/W_j = {ratmax}")
 print(f"  {int((st['shares'] > 0).sum())} of {nj} projects pay anything; "
       f"{int((rat > 1.0).sum())} cannot afford their share")
 _nw0 = int((wj <= 0).sum())
@@ -589,8 +608,10 @@ if _nw0:
           f"nothing, excluded first (ratio +inf) the moment they owe anything; "
           f"{int(((wj <= 0) & (st['shares'] > 0)).sum())} owe something "
           f"at A = J")
-print(f"  in comparable units: upgrades ${bill_j/(pj.sum()*1e3):.0f}/kW of "
-      f"requested MW vs W_j ${wj.sum()/(pj.sum()*1e3):.0f}/kW on average")
+print(f"  in comparable units: upgrades ${dollars(bill_j)/(pj.sum()*1e3):.0f}/kW "
+      f"of requested MW vs W_j ${dollars(wj.sum())/(pj.sum()*1e3):.0f}/kW on average"
+      + (f", at COST_MULT = {COST_MULT:g} times the guide's transmission costs"
+         if COST_MULT != 1.0 else ""))
 if rat.max() <= 1.0:
     print("WARNING: every share at A = J is affordable: Phase 1 will not fire. "
           "Scale up c_v l in upgrade_costs.csv to make the mechanism bite.")
@@ -658,7 +679,9 @@ def wtp_exclusion(q=None):
 # %% Cell 11: FULL RUN
 
 # saved in CSVs
-RESULTS_DIR = os.path.join(HERE, "run_results")
+# if cost was scaled save to scaled-cost folder
+RESULTS_DIR = os.path.join(HERE, "run_results" if COST_MULT == 1.0
+                                 else f"run_results_{COST_MULT:g}x")
 os.makedirs(RESULTS_DIR, exist_ok=True)
 
 _t = time.time()
@@ -682,8 +705,8 @@ _out = pd.DataFrame({
     "kV":         [bus_kv[b] for b in busj],
     "class":      classj,
     "MW":         pj,
-    "W":          wj,
-    "pays":       _pays,
+    "W":          dollars(wj),
+    "pays":       dollars(_pays),
     "frac_of_W":  _frac,
     "admitted":   adm,
     "excluded_phase1": np.isin(np.arange(nj), [r["pos"] for r in res_base["removals"]]),
@@ -692,12 +715,7 @@ _out = pd.DataFrame({
 _out.to_csv(os.path.join(RESULTS_DIR, "projects.csv"), index=False, na_rep="N/A")
 print(f"  projects.csv                 {len(_out):>5} rows")
 
-# ---- the final admitted set A on its own -------------------------------
-# Same columns as projects.csv minus `admitted`, which is True on every row
-# here. excluded_phase1 is kept: a True there marks a project that was dropped
-# in Phase 1 and won its place back in Phase 2, which projects.csv alone makes
-# tedious to pick out. pays/frac_of_W are never N/A in this file, since every
-# row is admitted and so carries a real final share.
+# final set on its own
 _adm = _out[_out["admitted"]].drop(columns=["admitted"])
 _adm.to_csv(os.path.join(RESULTS_DIR, "admitted.csv"), index=False)
 print(f"  admitted.csv                 {len(_adm):>5} rows")
@@ -705,7 +723,7 @@ print(f"  admitted.csv                 {len(_adm):>5} rows")
 # phase1_exclusions = projects excluded in phase 1
 _out = pd.DataFrame([
     dict(order=n + 1, pos=r["pos"], project=r["name"], q=r["q"], MW=r["mw"],
-         pays_at_exclusion=r["share"], W=r["w"],
+         pays_at_exclusion=dollars(r["share"]), W=dollars(r["w"]),
          ratio_at_exclusion=r["ratio"])
     for n, r in enumerate(res_base["removals"])
 ], columns=["order", "pos", "project", "q", "MW", "pays_at_exclusion", "W",
@@ -716,7 +734,7 @@ print(f"  phase1_exclusions.csv        {len(_out):>5} rows")
 # phase 2 readmissions = projects re-admitted in phase 2
 _out = pd.DataFrame([
     dict(order=n + 1, pos=a["pos"], project=a["name"], q=a["q"], MW=a["mw"],
-         pays_at_entry=a["share"], W=a["w"],
+         pays_at_entry=dollars(a["share"]), W=dollars(a["w"]),
          frac_at_entry=(a["share"] / a["w"] if a["w"] > 0 else np.inf))
     for n, a in enumerate(res_base["additions"])
 ], columns=["order", "pos", "project", "q", "MW", "pays_at_entry", "W",
@@ -738,7 +756,7 @@ if res_base["over"]:
             kV=br_kv[i],
             transformer=bool(br_xfmr[i]),
             length_km=br_len[i],
-            c_per_MW=br_cmw[i],
+            c_per_MW=dollars(br_cmw[i]),
             worst_k=0 if fg_k[f] < 0 else br_id[fg_k[f]],
             Rik_MW=rik[f], Rprime_MW=rp[f],
             base_MW=sig[f] * ff[f],
@@ -746,7 +764,7 @@ if res_base["over"]:
             over_MW=res_base["study"]["exc"][f],
             nsharers=int(((_sgn * dimp[f] > 0) & res_base["x"]).sum()),
             nrelief=int(((_sgn * dimp[f] < 0) & res_base["x"]).sum()),
-            cost=res_base["study"]["cost"][i]))
+            cost=dollars(res_base["study"]["cost"][i])))
     _upg = pd.DataFrame(_rows).sort_values("cost", ascending=False)
 else:
     _upg = pd.DataFrame(columns=[
@@ -768,9 +786,9 @@ _out = pd.DataFrame([
     ("phase1_exclusions",     len(res_base["removals"])),
     ("phase2_readmissions",   len(res_base["additions"])),
     ("upgraded_branches",     len(res_base["over"])),
-    ("total_upgrade_cost",    _total_cost),
-    ("total_payments",        res_base["shares"].sum()),
-    ("budget_balance_resid",  res_base["shares"].sum() - _total_cost),
+    ("total_upgrade_cost",    dollars(_total_cost)),
+    ("total_payments",        dollars(res_base["shares"].sum())),
+    ("budget_balance_resid",  dollars(res_base["shares"].sum() - _total_cost)),
     ("payers",                int((adm & (res_base["shares"] > 0)).sum())),
     ("max_frac_of_W",         float(ratio_sw(res_base["shares"], np.flatnonzero(adm)).max())),
     ("individual_rationality_ok",
@@ -782,4 +800,4 @@ print(f"  summary.csv                  {len(_out):>5} rows")
 
 print(f"\nadmitted {int(adm.sum())} of {nj} projects, {pj[adm].sum():.0f} of "
       f"{pj.sum():.0f} MW requested ({100*pj[adm].sum()/pj.sum():.1f}%); "
-      f"{len(res_base['over'])} upgrades, ${_total_cost/1e6:.2f}M")
+      f"{len(res_base['over'])} upgrades, ${dollars(_total_cost)/1e6:.2f}M")
